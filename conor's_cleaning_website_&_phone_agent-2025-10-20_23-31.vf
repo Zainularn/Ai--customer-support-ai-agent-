@@ -1,0 +1,6285 @@
+{
+  "version": {
+    "_version": 13.03,
+    "autoSaveFromRestore": false,
+    "canvasTemplates": [
+      {
+        "id": "j1iq39th",
+        "name": "retry",
+        "color": "#dc8879",
+        "nodeIDs": [
+          "68efd17c90086c7f9a3e596c"
+        ]
+      }
+    ],
+    "components": [],
+    "creatorID": 1817788,
+    "manualSave": false,
+    "model": {
+      "modelID": "68ea940a0a14e3bb2f981811"
+    },
+    "name": "Initial Version",
+    "platformData": {
+      "slots": [],
+      "intents": [
+        {
+          "key": "None",
+          "name": "None",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "6797c2110cfd6c00ccbedd9f",
+          "name": "No",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "I'm good",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "I think I'm good thanks",
+              "slots": []
+            },
+            {
+              "text": "Definitely not",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "Under no circumstances",
+              "slots": []
+            },
+            {
+              "text": "Not at all",
+              "slots": []
+            },
+            {
+              "text": "Nope, not at all",
+              "slots": []
+            },
+            {
+              "text": "No way",
+              "slots": []
+            },
+            {
+              "text": "By no means",
+              "slots": []
+            },
+            {
+              "text": "Not in the slightest",
+              "slots": []
+            },
+            {
+              "text": "No chance",
+              "slots": []
+            },
+            {
+              "text": "Absolutely not",
+              "slots": []
+            },
+            {
+              "text": "Not at all",
+              "slots": []
+            },
+            {
+              "text": "Negative",
+              "slots": []
+            },
+            {
+              "text": "Sorry, no",
+              "slots": []
+            },
+            {
+              "text": "Definitely not",
+              "slots": []
+            },
+            {
+              "text": "That's wrong",
+              "slots": []
+            },
+            {
+              "text": "Incorrect",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "No",
+              "slots": []
+            }
+          ],
+          "noteID": "6z5400xfo",
+          "description": "Trigger this intent then the user responds negatively"
+        },
+        {
+          "key": "6797c2660cfd6c00ccbeddd1",
+          "name": "Yes",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "Definitely",
+              "slots": []
+            },
+            {
+              "text": "Indeed",
+              "slots": []
+            },
+            {
+              "text": "Of course",
+              "slots": []
+            },
+            {
+              "text": "Certainly",
+              "slots": []
+            },
+            {
+              "text": "Without question",
+              "slots": []
+            },
+            {
+              "text": "Sure",
+              "slots": []
+            },
+            {
+              "text": "Definitely",
+              "slots": []
+            },
+            {
+              "text": "You bet",
+              "slots": []
+            },
+            {
+              "text": "Without a doubt",
+              "slots": []
+            },
+            {
+              "text": "By all means",
+              "slots": []
+            },
+            {
+              "text": "Agreed",
+              "slots": []
+            },
+            {
+              "text": "Absolutely",
+              "slots": []
+            },
+            {
+              "text": "That's correct",
+              "slots": []
+            },
+            {
+              "text": "Indeed",
+              "slots": []
+            },
+            {
+              "text": "Affirmative",
+              "slots": []
+            },
+            {
+              "text": "You are right",
+              "slots": []
+            },
+            {
+              "text": "Correct",
+              "slots": []
+            },
+            {
+              "text": "Yep",
+              "slots": []
+            },
+            {
+              "text": "Yes",
+              "slots": []
+            }
+          ],
+          "noteID": "6z5410xvw",
+          "description": "Trigger this intent when the user responds positively."
+        },
+        {
+          "key": "68ebdb53b2dd31782db5150d",
+          "name": "House",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "House",
+              "slots": []
+            },
+            {
+              "text": "Home",
+              "slots": []
+            },
+            {
+              "text": "Family home",
+              "slots": []
+            },
+            {
+              "text": "Residence",
+              "slots": []
+            }
+          ],
+          "noteID": "6z5420xf4",
+          "description": "The user's property typr is a house"
+        },
+        {
+          "key": "68ebdbb6b2dd31782db5153c",
+          "name": "Apartment",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "Apartment",
+              "slots": []
+            },
+            {
+              "text": "penthouse",
+              "slots": []
+            },
+            {
+              "text": "loft",
+              "slots": []
+            },
+            {
+              "text": "duplex",
+              "slots": []
+            },
+            {
+              "text": "studio apartment",
+              "slots": []
+            },
+            {
+              "text": "condominium",
+              "slots": []
+            }
+          ],
+          "noteID": "6z5430xrl",
+          "description": "The user's property  type is an apartment"
+        }
+      ],
+      "settings": {
+        "restart": true,
+        "repeat": 100,
+        "locales": [
+          "en-US"
+        ],
+        "globalNoMatch": {
+          "type": "static",
+          "prompt": {
+            "content": [
+              {
+                "children": [
+                  {
+                    "text": "Sorry, I didn’t get that. Please try again."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "messageDelay": {
+          "durationMilliseconds": 500
+        },
+        "defaultVoice": "elevenlabs:eleven_turbo_v2_5:ZF6FPAbjXT4488VcRRnw",
+        "deepgramASR": {
+          "silenceWaitMS": 10,
+          "punctuationWaitMS": 200,
+          "partialWaitMS": 1000,
+          "interruptionWaitWords": 1,
+          "audioCue": null
+        }
+      },
+      "publishing": {
+        "avatar": "https://cdn.voiceflow.com/assets/logo.png",
+        "color": "#397DFF",
+        "description": "Hi, how can I help you today?",
+        "feedback": false,
+        "image": "https://cdn.voiceflow.com/assets/logo.png",
+        "persistence": "localStorage",
+        "position": "right",
+        "spacing": {
+          "side": 24,
+          "bottom": 24
+        },
+        "title": "Your AI agent",
+        "watermark": true,
+        "audioInterface": true
+      },
+      "platform": "webchat"
+    },
+    "programResources": {
+      "agents": {},
+      "prompts": {
+        "68efce219d6eb8a1cd68e629": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "We have just asked the user to provide their name and phone number, we need to\r attempt to extract the information and confirm it with them.\n\r\nHere is their reply:\n\r\n{last_utterance}\r\n\nIf there is a valid name and phone number present, then you must do a confirmation,\r e.g \"Ok just quickly to confirm your name is [name] and your number is [number]. Is\r that correct?\"\n\r\nHowever, if one or both are missing or appear to be invalid, you must output only\r\n'RETRY' as your response and nothing else. This RETRY variable will be checked for\r and if it matches exactly then it will trigger another attempt to capture.\n\r\nSo please either:\r\na) write a short and sweet confirmation message\r\nOR\r\nb) output RETRY for another attempt at capturing"
+            }
+          ]
+        },
+        "68efd2a99d6eb8a1cd68e638": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "we have just confirmed the user's name & phone number, now we need to store their name as a variable\n\nplease output their name and  name only"
+            }
+          ]
+        },
+        "68efd37f9d6eb8a1cd68e63e": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "we have just confirmed the user's name & phone number, now we need to store their name as a variable\r\n﻿\r\nplease output their and phone number  only"
+            }
+          ]
+        },
+        "68ea8500b2b30331f9df16e8": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "User\r\nSummarize the customers question below and ask them to confirm if thats what they\r\nmeant.They should be able to answer only with yes or no, this is a confirmation step,\r\nnot asking for more information.\r\nQuestion: {first_user_reply}\r\nEnsure your tone is empathetic. Speak directly to the end customer. Keep your answer\r\nbrief and two sentences max."
+            }
+          ]
+        },
+        "68ea882bb2b30331f9df16eb": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "User\r\nWhat does the customer want to do? Learn\r\nAsk a question, get a realtime quote or something else e entirely?\r\nYou must output a label for this only, your options are:\r\n\"ask_a_question\": general questions about our business, our services, how we operate\r\netc, these will be routed to a knowledge base of our company docs to be answered\r\n\"get_a_quote\": they are asking about pricing or have directly requested a quote etc,\r\nthis will take them to a real time quotation tool that takes in their property type and\r\nsize then returns the estimate.\r\n\"other\": anything outside of these two\r\nDO NOT INCLUDE ANY OTHER EXPLANATION OR REASONING IN YOUR RESPONSE,\r\nJUST GIVE THE LABEL AS THE OUTPUT ONLY."
+            }
+          ]
+        },
+        "68ea920cb2b30331f9df1723": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "You are an Al customer support rep from Conor's Cleaning helping a customer with\r\ntheir question. Use the provided details below to answer the customers question.\r\nEnsure to keep your answer brief and speak directly to the end customer. You are\r speaking to them over the phone.\r\nInput data:\r\n1. Provided details: {chunks}\r\n2. The user's original question: {first_user_reply}\r\n3. Our summary of their problem that they confirmed: {summarized_problem}"
+            }
+          ]
+        },
+        "68ebddf1ef97555f3bcab08e": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "Extract the number of square feet from what the user said in numerical only format.\r\ne.g. 500\n\r\r\nInclude nothing else in your response.\n\r\nThis will be saved as a variable and passed via API to a quote generator function."
+            }
+          ]
+        },
+        "68ebedf6ef97555f3bcab0ac": {
+          "settings": {
+            "useStructuredOutput": false,
+            "model": "claude-4-sonnet",
+            "maxTokens": 5000,
+            "temperature": 0.3
+          },
+          "system": "",
+          "messages": [
+            {
+              "role": "user",
+              "content": "{vf_memory}"
+            },
+            {
+              "role": "user",
+              "content": "Write a short and clear explanation of this quote for the customer's {property_type}:\r\n{raw_quote_data}\r\nYour response will be read over the phone and so must be all in one paragraph, be no\r\nlonger than 3-4 short sentences.\r\nIt should read like:\r\n\"Based on your requirements we can offer four different packages: Regular\r\nMaintenance Cleaning at $90, which covers standard weekly or bi-weekly cleaning,\r\nDeep Cleaning at $150 for a more thorough top-to-bottom refresh, Move In/Move Out\r\nCleaning at $170 for preparing or cleaning after a home transition, and Post-\r\nRenovation Cleaning at $200 for handling construction dust and debris.\"\n\nDon't ask a question in the end just give them this description if the services and price like above"
+            }
+          ]
+        }
+      },
+      "apiTools": {},
+      "messages": {
+        "68ea83bbc3ed9a68ba8bfba3": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Hey welcome to conor's cleaning service how can i help you today!"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              },
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Welcome to Conor's cleaning service, how can I assist you today?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ea85e4c3ed9a68ba8bfc31": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "text": "{summarized_problem}"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ea86d4c3ed9a68ba8bfc5b": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "sorry, i could'nt understand. can you answer me in yes or no"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              },
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "apologies, I didn't catch that. Can you respond with a yes or no?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ebe010b2dd31782db5171c": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "one sec while i generate your quote "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ebda75b2dd31782db51462": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Ok sure to give you an instant quote I\r\njust need the property type and size\r\nin square feet\r\n"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ebda8fb2dd31782db51474": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Is the property a house or an\r\napartment?"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ebdbd0b2dd31782db51553": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Sorry, i didn't get that, is it house or appartment"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ebdd11b2dd31782db51612": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "How many sq feet is it"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68ef8880a769a185cc42b168": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Please provide your Name and phone number ,so our team can call you back"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efd407006b47bf6a87122e": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Great, let me add this into our system "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efda41006b47bf6a871365": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "All done ! thank you"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efda85006b47bf6a871371": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Damn it! something went wrong"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efcf9b006b47bf6a871092": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "text": "{last_response}"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efd015006b47bf6a8710b7": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "So, could you please tell me again tour Name & Phone no."
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efd0ab006b47bf6a87111d": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Sorry I didn't get that, could you please tell me again your name & phone no."
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "so, our team can reach out to you"
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "68efd17c9d6eb8a1cd68e632": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "So, could you please tell me again tour Name & Phone no."
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        }
+      },
+      "integrationTools": {},
+      "mcpIntegrationTools": {}
+    },
+    "prototype": {
+      "type": "chat",
+      "data": {
+        "name": "conor's cleaning website & phone agent",
+        "locales": [
+          "en-US"
+        ]
+      },
+      "model": {
+        "intents": [
+          {
+            "key": "6797c2110cfd6c00ccbedd9f",
+            "name": "No",
+            "slots": [],
+            "inputs": [
+              {
+                "text": "I'm good",
+                "slots": []
+              },
+              {
+                "text": "Nope",
+                "slots": []
+              },
+              {
+                "text": "I think I'm good thanks",
+                "slots": []
+              },
+              {
+                "text": "Definitely not",
+                "slots": []
+              },
+              {
+                "text": "Under no circumstances",
+                "slots": []
+              },
+              {
+                "text": "Not at all",
+                "slots": []
+              },
+              {
+                "text": "Nope, not at all",
+                "slots": []
+              },
+              {
+                "text": "No way",
+                "slots": []
+              },
+              {
+                "text": "By no means",
+                "slots": []
+              },
+              {
+                "text": "Not in the slightest",
+                "slots": []
+              },
+              {
+                "text": "No chance",
+                "slots": []
+              },
+              {
+                "text": "Absolutely not",
+                "slots": []
+              },
+              {
+                "text": "Negative",
+                "slots": []
+              },
+              {
+                "text": "Sorry, no",
+                "slots": []
+              },
+              {
+                "text": "That's wrong",
+                "slots": []
+              },
+              {
+                "text": "Incorrect",
+                "slots": []
+              },
+              {
+                "text": "No",
+                "slots": []
+              }
+            ],
+            "noteID": "6z5400xfo",
+            "description": "Trigger this intent then the user responds negatively"
+          },
+          {
+            "key": "6797c2660cfd6c00ccbeddd1",
+            "name": "Yes",
+            "slots": [],
+            "inputs": [
+              {
+                "text": "Definitely",
+                "slots": []
+              },
+              {
+                "text": "Indeed",
+                "slots": []
+              },
+              {
+                "text": "Of course",
+                "slots": []
+              },
+              {
+                "text": "Certainly",
+                "slots": []
+              },
+              {
+                "text": "Without question",
+                "slots": []
+              },
+              {
+                "text": "Sure",
+                "slots": []
+              },
+              {
+                "text": "You bet",
+                "slots": []
+              },
+              {
+                "text": "Without a doubt",
+                "slots": []
+              },
+              {
+                "text": "By all means",
+                "slots": []
+              },
+              {
+                "text": "Agreed",
+                "slots": []
+              },
+              {
+                "text": "Absolutely",
+                "slots": []
+              },
+              {
+                "text": "That's correct",
+                "slots": []
+              },
+              {
+                "text": "Affirmative",
+                "slots": []
+              },
+              {
+                "text": "You are right",
+                "slots": []
+              },
+              {
+                "text": "Correct",
+                "slots": []
+              },
+              {
+                "text": "Yep",
+                "slots": []
+              },
+              {
+                "text": "Yes",
+                "slots": []
+              }
+            ],
+            "noteID": "6z5410xvw",
+            "description": "Trigger this intent when the user responds positively."
+          },
+          {
+            "key": "68ebdb53b2dd31782db5150d",
+            "name": "House",
+            "slots": [],
+            "inputs": [
+              {
+                "text": "House",
+                "slots": []
+              },
+              {
+                "text": "Home",
+                "slots": []
+              },
+              {
+                "text": "Family home",
+                "slots": []
+              },
+              {
+                "text": "Residence",
+                "slots": []
+              }
+            ],
+            "noteID": "6z5420xf4",
+            "description": "The user's property typr is a house"
+          },
+          {
+            "key": "68ebdbb6b2dd31782db5153c",
+            "name": "Apartment",
+            "slots": [],
+            "inputs": [
+              {
+                "text": "Apartment",
+                "slots": []
+              },
+              {
+                "text": "penthouse",
+                "slots": []
+              },
+              {
+                "text": "loft",
+                "slots": []
+              },
+              {
+                "text": "duplex",
+                "slots": []
+              },
+              {
+                "text": "studio apartment",
+                "slots": []
+              },
+              {
+                "text": "condominium",
+                "slots": []
+              }
+            ],
+            "noteID": "6z5430xrl",
+            "description": "The user's property  type is an apartment"
+          },
+          {
+            "key": "None",
+            "name": "None",
+            "slots": [],
+            "inputs": [
+              {
+                "text": "None"
+              }
+            ],
+            "noteID": null
+          }
+        ],
+        "slots": []
+      },
+      "context": {
+        "stack": [
+          {
+            "diagramID": "64dbb6696a8fab0013dba194",
+            "storage": {},
+            "variables": {}
+          }
+        ],
+        "variables": {}
+      },
+      "surveyorContext": {
+        "platform": "webchat",
+        "slotsMap": {},
+        "extraSlots": [],
+        "cmsEntities": {},
+        "extraIntents": [],
+        "cmsVariables": {
+          "name": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "the user's name ",
+            "defaultValue": null
+          },
+          "phone_number": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "user's phone number",
+            "defaultValue": null
+          },
+          "sessions": {
+            "isSystem": true,
+            "description": "The number of times a particular user has opened the app.",
+            "defaultValue": null
+          },
+          "user_id": {
+            "isSystem": true,
+            "description": "The user's unique ID.",
+            "defaultValue": null
+          },
+          "timestamp": {
+            "isSystem": true,
+            "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+            "defaultValue": null
+          },
+          "platform": {
+            "isSystem": true,
+            "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+            "defaultValue": null
+          },
+          "locale": {
+            "isSystem": true,
+            "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+            "defaultValue": null
+          },
+          "intent_confidence": {
+            "isSystem": true,
+            "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+            "defaultValue": null
+          },
+          "last_response": {
+            "isSystem": true,
+            "description": "The agent's last response (text/speak) in a string.",
+            "defaultValue": null
+          },
+          "last_event": {
+            "isSystem": true,
+            "description": "The object containing the last event that the user client has triggered.",
+            "defaultValue": null
+          },
+          "last_utterance": {
+            "isSystem": true,
+            "description": "The user's last utterance in a text string.",
+            "defaultValue": null
+          },
+          "vf_memory": {
+            "isSystem": true,
+            "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+            "defaultValue": null
+          },
+          "first_user_reply": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "the user's first reply",
+            "defaultValue": null
+          },
+          "desire_action": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "the most likely the prospects wants to take",
+            "defaultValue": null
+          },
+          "summarized_problem": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "summary of cutomer's problem",
+            "defaultValue": null
+          },
+          "chunks": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "",
+            "defaultValue": null
+          },
+          "raw_quote_data": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "raw quote data from intant quote generator tool",
+            "defaultValue": null
+          },
+          "property_type": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "the user's property, a house or an appartment",
+            "defaultValue": null
+          },
+          "property_size": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "ths size of the user's propertyin square feet",
+            "defaultValue": null
+          }
+        },
+        "usedIntentsSet": [
+          "6797c2660cfd6c00ccbeddd1",
+          "6797c2110cfd6c00ccbedd9f",
+          "68ebdb53b2dd31782db5150d",
+          "68ebdbb6b2dd31782db5153c"
+        ],
+        "functionDefinitions": {},
+        "referencedAgentsIDs": [],
+        "referencedPromptIDs": [
+          "68ea8500b2b30331f9df16e8",
+          "68ea882bb2b30331f9df16eb",
+          "68ea920cb2b30331f9df1723",
+          "68ebddf1ef97555f3bcab08e",
+          "68ebedf6ef97555f3bcab0ac",
+          "68efce219d6eb8a1cd68e629",
+          "68efd2a99d6eb8a1cd68e638",
+          "68efd37f9d6eb8a1cd68e63e"
+        ],
+        "referencedAPIToolIDs": [],
+        "referencedResponseIDs": [
+          "68efd17c9d6eb8a1cd68e632",
+          "68ea83bbc3ed9a68ba8bfba3",
+          "68ea85e4c3ed9a68ba8bfc31",
+          "68ea86d4c3ed9a68ba8bfc5b",
+          "68ebda75b2dd31782db51462",
+          "68ebda8fb2dd31782db51474",
+          "68ebdbd0b2dd31782db51553",
+          "68ebdd11b2dd31782db51612",
+          "68ebe010b2dd31782db5171c",
+          "68ef8880a769a185cc42b168",
+          "68efcf9b006b47bf6a871092",
+          "68efd015006b47bf6a8710b7",
+          "68efd0ab006b47bf6a87111d",
+          "68efd407006b47bf6a87122e",
+          "68efda41006b47bf6a871365",
+          "68efda85006b47bf6a871371"
+        ],
+        "referencedIntegrationToolIDs": [],
+        "referencedMCPIntegrationToolIDs": [],
+        "interfaces": [],
+        "permissions": [],
+        "usedEventsSet": [],
+        "goToIntentsSet": []
+      },
+      "settings": {},
+      "platform": "webchat"
+    },
+    "settings": {
+      "widget": {
+        "type": "chat",
+        "chat": {
+          "voiceInput": true,
+          "voiceOutput": true,
+          "renderMode": "widget",
+          "headerImage": {
+            "enabled": true
+          },
+          "agentImage": {
+            "enabled": false
+          },
+          "banner": {
+            "title": "Your AI agent",
+            "description": "How can I help you today?",
+            "enabled": true
+          },
+          "placeholderText": "Message...",
+          "disclaimer": {
+            "enabled": false,
+            "title": "Privacy notice",
+            "description": "Before we can proceed with your conversation, we kindly ask you to review and accept our privacy policy, outlining how we handle and protect your personal information throughout our services.",
+            "primaryButtonText": "Submit",
+            "secondaryButtonText": "Privacy policy",
+            "secondaryButtonURL": ""
+          },
+          "aiDisclaimer": {
+            "text": "Generated by AI, double-check for accuracy.",
+            "enabled": false
+          },
+          "handoffToAgentImageURL": ""
+        },
+        "voice": {
+          "renderMode": "full",
+          "content": {
+            "talkingText": "Talk to interrupt",
+            "endButtonText": "End",
+            "listeningText": "Listening...",
+            "startButtonText": "Start a call",
+            "callToActionText": "How can I help you?"
+          }
+        },
+        "common": {
+          "sideSpacing": "20",
+          "bottomSpacing": "20",
+          "position": "right",
+          "fontFamily": "UCity Pro",
+          "primaryColor": {
+            "color": "#397DFF",
+            "palette": {
+              "50": "#E7F5FD",
+              "100": "#C6E4FB",
+              "200": "#A2D2FA",
+              "300": "#87BFFB",
+              "400": "#659FFD",
+              "500": "#397DFF",
+              "600": "#2F68DB",
+              "700": "#264EB4",
+              "800": "#1C368E",
+              "900": "#0F1E61"
+            }
+          },
+          "poweredBy": false,
+          "launcher": {
+            "type": "icon",
+            "text": "Test your agent"
+          },
+          "footerLink": {
+            "enabled": false
+          },
+          "persistence": "localStorage"
+        },
+        "security": {
+          "approvedDomains": {
+            "enabled": false,
+            "domains": ""
+          },
+          "disableTranscript": false
+        }
+      },
+      "memory": {
+        "turns": 25
+      },
+      "llmFallback": {
+        "models": {
+          "open-ai": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          },
+          "anthropic": {
+            "*": {
+              "provider": "open-ai",
+              "model": "gpt-4.1-2025-04-14"
+            }
+          },
+          "groq": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          },
+          "google": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          }
+        }
+      },
+      "intentClassification": {
+        "type": "rag",
+        "params": {
+          "model": "claude-3.5-haiku",
+          "temperature": 0.1
+        },
+        "promptWrapper": null
+      },
+      "voice": {
+        "failureMessage": "We’re sorry, but the call cannot be completed at this time. Please try again later.",
+        "hasCallRecording": true,
+        "tts": {
+          "provider": "elevenlabs",
+          "voice": "ZF6FPAbjXT4488VcRRnw",
+          "model": "eleven_turbo_v2_5",
+          "settings": {}
+        }
+      },
+      "globalNoMatch": {
+        "type": "static",
+        "prompt": [
+          {
+            "text": [
+              "Sorry, I didn’t get that. Please try again."
+            ]
+          }
+        ]
+      }
+    },
+    "topics": [
+      {
+        "type": "DIAGRAM",
+        "sourceID": "64dbb6696a8fab0013dba194"
+      }
+    ],
+    "variables": [
+      "name",
+      "phone_number",
+      "sessions",
+      "user_id",
+      "timestamp",
+      "platform",
+      "locale",
+      "intent_confidence",
+      "last_response",
+      "last_event",
+      "last_utterance",
+      "vf_memory",
+      "first_user_reply",
+      "desire_action",
+      "summarized_problem",
+      "chunks",
+      "raw_quote_data",
+      "property_type",
+      "property_size"
+    ],
+    "_id": "68ea82f8c3ed9a68ba8bfae8",
+    "updatedAt": "2025-10-20T18:00:52.956Z",
+    "publishedAt": "2024-09-27T16:54:27.996Z",
+    "domains": [
+      {
+        "id": "cla06iyr900b206pkh8d4ap8n",
+        "name": "Home",
+        "live": true,
+        "topicIDs": [
+          "64dbb6696a8fab0013dba194"
+        ],
+        "rootDiagramID": "64dbb6696a8fab0013dba194",
+        "updatedBy": 1817788,
+        "updatedAt": "2025-10-11T16:16:56.124Z"
+      }
+    ],
+    "projectID": "68ea82f8c3ed9a68ba8bfae7",
+    "rootDiagramID": "64dbb6696a8fab0013dba194",
+    "templateDiagramID": "64dbb6696a8fab0013dba195"
+  },
+  "diagrams": {
+    "64dbb6696a8fab0013dba195": {
+      "name": "Template Diagram",
+      "type": "TEMPLATE",
+      "zoom": 100,
+      "nodes": {
+        "68efd17c90086c7f9a3e5969": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efd17c9d6eb8a1cd68e632",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efd17c90086c7f9a3e596a"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efd17c90086c7f9a3e5969"
+        },
+        "68efd17c90086c7f9a3e596c": {
+          "type": "block",
+          "data": {
+            "name": "New Block 18 copy",
+            "color": "",
+            "steps": [
+              "68efd17c90086c7f9a3e5969"
+            ]
+          },
+          "nodeID": "68efd17c90086c7f9a3e596c",
+          "coords": [
+            3641.0720305689533,
+            -64.38102621109083
+          ]
+        }
+      },
+      "offsetX": 0,
+      "offsetY": 0,
+      "modified": 1701833501,
+      "creatorID": 1817788,
+      "variables": [],
+      "menuItems": [],
+      "_id": "68ea82f8c3ed9a68ba8bfaea",
+      "diagramID": "64dbb6696a8fab0013dba195",
+      "versionID": "68ea82f8c3ed9a68ba8bfae8"
+    },
+    "64dbb6696a8fab0013dba194": {
+      "name": "ROOT",
+      "type": "TOPIC",
+      "zoom": 136.13116646151994,
+      "nodes": {
+        "start00000000000000000000": {
+          "type": "start",
+          "data": {
+            "name": "Start",
+            "color": "#56b365",
+            "steps": [],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "68ea83be65d1401ee6c2c568",
+                  "id": "6032afcf359e8c14c06c0319",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          -142.14,
+                          150.21
+                        ]
+                      },
+                      {
+                        "point": [
+                          -55.5,
+                          150.35
+                        ]
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            },
+            "label": "Start"
+          },
+          "nodeID": "start00000000000000000000",
+          "coords": [
+            -206.46946729799114,
+            128.21309443697345
+          ]
+        },
+        "68ea83be65d1401ee6c2c566": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68ea83bbc3ed9a68ba8bfba3",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea83be65d1401ee6c2c567"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea83be65d1401ee6c2c566"
+        },
+        "68ea83be65d1401ee6c2c568": {
+          "type": "block",
+          "data": {
+            "name": "Welcome",
+            "steps": [
+              "68ea83be65d1401ee6c2c566",
+              "68ea842a65d1401ee6c2c573"
+            ],
+            "color": ""
+          },
+          "nodeID": "68ea83be65d1401ee6c2c568",
+          "coords": [
+            109.50387205496224,
+            123.34900822284798
+          ]
+        },
+        "68ea842a65d1401ee6c2c573": {
+          "type": "capture-v3",
+          "data": {
+            "name": "Capture",
+            "capture": {
+              "type": "user-reply",
+              "variableID": "68ea8481c3ed9a68ba8bfbca"
+            },
+            "listenForOtherTriggers": false,
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ea84de65d1401ee6c2c582",
+                  "id": "68ea842a65d1401ee6c2c574",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          275.69,
+                          323.1
+                        ]
+                      },
+                      {
+                        "point": [
+                          353.32,
+                          323.1
+                        ]
+                      },
+                      {
+                        "point": [
+                          353.32,
+                          143.79
+                        ]
+                      },
+                      {
+                        "point": [
+                          430.96,
+                          143.79
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea842a65d1401ee6c2c573",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "68ea84de65d1401ee6c2c582": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgmhksr800f7358dcl7ofc9n",
+                "type": "prompt",
+                "label": null,
+                "value": "68ea8500b2b30331f9df16e8",
+                "variableID": "68ea9179c3ed9a68ba8bff8a"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea84de65d1401ee6c2c583"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea84de65d1401ee6c2c582"
+        },
+        "68ea84de65d1401ee6c2c584": {
+          "type": "block",
+          "data": {
+            "name": "conform problem ",
+            "steps": [
+              "68ea84de65d1401ee6c2c582",
+              "68ea85be65d1401ee6c2c58c",
+              "68ea868365d1401ee6c2c591"
+            ],
+            "color": ""
+          },
+          "nodeID": "68ea84de65d1401ee6c2c584",
+          "coords": [
+            597.1409393523176,
+            64.97446511383917
+          ]
+        },
+        "68ea85be65d1401ee6c2c58c": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea85be65d1401ee6c2c58d"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "68ea85e4c3ed9a68ba8bfc31"
+          },
+          "nodeID": "68ea85be65d1401ee6c2c58c"
+        },
+        "68ea868365d1401ee6c2c591": {
+          "type": "choice-v2",
+          "data": {
+            "name": "Choice",
+            "items": [
+              {
+                "id": "cmgmhtrho00j7358dtry3o1e7",
+                "intentID": "6797c2660cfd6c00ccbeddd1",
+                "button": {
+                  "label": [
+                    {
+                      "text": [
+                        ""
+                      ]
+                    }
+                  ]
+                },
+                "rules": [],
+                "automaticReprompt": null
+              },
+              {
+                "id": "cmgmhu8k100k7358dxg8up0xu",
+                "intentID": "6797c2110cfd6c00ccbedd9f",
+                "rules": [],
+                "button": null,
+                "automaticReprompt": null
+              }
+            ],
+            "listenForOtherTriggers": true,
+            "portsV2": {
+              "byKey": {
+                "cmgmhtrho00j7358dtry3o1e7": {
+                  "id": "68ea868565d1401ee6c2c594",
+                  "target": "68ea87a565d1401ee6c2c5a2",
+                  "type": "",
+                  "data": {}
+                },
+                "cmgmhu8k100k7358dxg8up0xu": {
+                  "id": "68ea869b65d1401ee6c2c596",
+                  "target": null,
+                  "type": ""
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "noMatch": {
+              "repromptID": "68ea86d4c3ed9a68ba8bfc5b"
+            }
+          },
+          "nodeID": "68ea868365d1401ee6c2c591",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "68ea87a565d1401ee6c2c5a0": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgmi0pje00o3358dxuqhyu60",
+                "type": "prompt",
+                "label": null,
+                "value": "68ea882bb2b30331f9df16eb",
+                "variableID": "68ea8816c3ed9a68ba8bfcf7"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea87a565d1401ee6c2c5a1"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea87a565d1401ee6c2c5a0"
+        },
+        "68ea87a565d1401ee6c2c5a2": {
+          "type": "block",
+          "data": {
+            "name": "intent classsifier/Router",
+            "steps": [
+              "68ea87a565d1401ee6c2c5a0",
+              "68ea891065d1401ee6c2c5aa"
+            ],
+            "color": ""
+          },
+          "nodeID": "68ea87a565d1401ee6c2c5a2",
+          "coords": [
+            1184.6602445303254,
+            77.55093475362277
+          ]
+        },
+        "68ea891065d1401ee6c2c5aa": {
+          "type": "condition-v3",
+          "data": {
+            "name": "",
+            "noMatch": {
+              "path": true,
+              "repromptID": null,
+              "pathLabel": null
+            },
+            "condition": {
+              "type": "logic",
+              "items": [
+                {
+                  "id": "cmgmi7zwb00qe358dnesuddqv",
+                  "value": {
+                    "type": "value-variable",
+                    "matchAll": true,
+                    "assertions": [
+                      {
+                        "lhs": {
+                          "variableID": "68ea8816c3ed9a68ba8bfcf7",
+                          "path": ""
+                        },
+                        "rhs": [
+                          {
+                            "text": [
+                              "ask_a_question"
+                            ]
+                          }
+                        ],
+                        "key": "cmgmi7zwc00qf358dtg9yybyz",
+                        "operation": "is"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "cmgmi95j500si358dfaw4z9tm",
+                  "value": {
+                    "type": "value-variable",
+                    "matchAll": true,
+                    "assertions": [
+                      {
+                        "lhs": {
+                          "variableID": "68ea8816c3ed9a68ba8bfcf7",
+                          "path": ""
+                        },
+                        "rhs": [
+                          {
+                            "text": [
+                              "get_a_quote"
+                            ]
+                          }
+                        ],
+                        "key": "cmgmi95j500sj358dc8eamha0",
+                        "operation": "is"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "id": "cmgmiaeq500um358d67jquvxa",
+                  "value": {
+                    "type": "value-variable",
+                    "matchAll": true,
+                    "assertions": [
+                      {
+                        "lhs": {
+                          "variableID": "68ea8816c3ed9a68ba8bfcf7"
+                        },
+                        "rhs": [
+                          {
+                            "text": [
+                              "other"
+                            ]
+                          }
+                        ],
+                        "key": "cmgmiaeq500un358d7ghuml4c",
+                        "operation": "is"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea891065d1401ee6c2c5ab"
+                },
+                "else": {
+                  "id": "68ebd7076c889eda5aff2c79",
+                  "target": null,
+                  "type": "else",
+                  "data": {}
+                },
+                "cmgmi7zwb00qe358dnesuddqv": {
+                  "id": "68ebd6eb6c889eda5aff2c72",
+                  "target": "68ea89ea65d1401ee6c2c5b9",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          1350.84,
+                          239.71
+                        ]
+                      },
+                      {
+                        "point": [
+                          1521.1,
+                          239.71
+                        ]
+                      },
+                      {
+                        "point": [
+                          1521.1,
+                          -25.93
+                        ]
+                      },
+                      {
+                        "point": [
+                          1691.36,
+                          -25.93
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                },
+                "cmgmiaeq500um358d67jquvxa": {
+                  "id": "68ebd6eb6c889eda5aff2c74",
+                  "target": null,
+                  "type": ""
+                },
+                "cmgmi95j500si358dfaw4z9tm": {
+                  "id": "68ebd6eb6c889eda5aff2c73",
+                  "target": "68ea89f265d1401ee6c2c5c2",
+                  "type": "",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea891065d1401ee6c2c5aa"
+        },
+        "68ea89ea65d1401ee6c2c5b9": {
+          "type": "block",
+          "data": {
+            "name": "KB Query",
+            "steps": [
+              "68ea8f160550f96c85c4d62e"
+            ],
+            "color": "",
+            "triggers": []
+          },
+          "nodeID": "68ea89ea65d1401ee6c2c5b9",
+          "coords": [
+            1856.3605388349554,
+            -52.929598392641665
+          ]
+        },
+        "68ea89f265d1401ee6c2c5c0": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea89f265d1401ee6c2c5c1"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "68ebda75b2dd31782db51462"
+          },
+          "nodeID": "68ea89f265d1401ee6c2c5c0"
+        },
+        "68ea89f265d1401ee6c2c5c2": {
+          "type": "block",
+          "data": {
+            "name": "New Block 5",
+            "steps": [
+              "68ea89f265d1401ee6c2c5c0",
+              "68ebda826c889eda5aff2c7e",
+              "68ebdaee6c889eda5aff2c96"
+            ]
+          },
+          "nodeID": "68ea89f265d1401ee6c2c5c2",
+          "coords": [
+            1961.943681263051,
+            186.98622061823164
+          ]
+        },
+        "68ea89f965d1401ee6c2c5c9": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea89f965d1401ee6c2c5ca"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea89f965d1401ee6c2c5c9"
+        },
+        "68ea89f965d1401ee6c2c5cb": {
+          "type": "block",
+          "data": {
+            "name": "New Block 6",
+            "steps": [
+              "68ea89f965d1401ee6c2c5c9"
+            ]
+          },
+          "nodeID": "68ea89f965d1401ee6c2c5cb",
+          "coords": [
+            1769.6510489415969,
+            757.1479146526566
+          ]
+        },
+        "68ea8a0365d1401ee6c2c5d2": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea8a0365d1401ee6c2c5d3"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea8a0365d1401ee6c2c5d2"
+        },
+        "68ea8a0365d1401ee6c2c5d4": {
+          "type": "block",
+          "data": {
+            "name": "New Block 7",
+            "steps": [
+              "68ea8a0365d1401ee6c2c5d2"
+            ]
+          },
+          "nodeID": "68ea8a0365d1401ee6c2c5d4",
+          "coords": [
+            1298.7756267725,
+            540.5463749500445
+          ]
+        },
+        "68ea8a8665d1401ee6c2c5de": {
+          "type": "markup_text",
+          "data": {
+            "name": "Block",
+            "scale": 1,
+            "rotate": -0.00015053730066605375,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Tool #1:Answer from KNolwdge base",
+                    "fontFamily": "Arial",
+                    "color": {
+                      "r": 59,
+                      "g": 64,
+                      "b": 66,
+                      "a": 1
+                    }
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 440.7181004158482,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            }
+          },
+          "nodeID": "68ea8a8665d1401ee6c2c5de",
+          "coords": [
+            1643.014309240549,
+            -130.54076640250466
+          ]
+        },
+        "68ea8b4565d1401ee6c2c5e4": {
+          "type": "markup_text",
+          "data": {
+            "scale": 1,
+            "rotate": 0,
+            "content": [
+              {
+                "textAlign": "center",
+                "children": [
+                  {
+                    "text": "Tool #2:Generate Instant Quote"
+                  }
+                ]
+              }
+            ],
+            "overrideWidth": 385.9990446745658,
+            "backgroundColor": {
+              "r": 197,
+              "g": 231,
+              "b": 246,
+              "a": 1
+            },
+            "name": "Block"
+          },
+          "nodeID": "68ea8b4565d1401ee6c2c5e4",
+          "coords": [
+            1769.2857450617385,
+            128.06803280298564
+          ]
+        },
+        "68ea8f160550f96c85c4d62e": {
+          "type": "kb-search",
+          "data": {
+            "name": "",
+            "question": [
+              {
+                "text": [
+                  "User's first messege",
+                  {
+                    "variableID": "68ea8481c3ed9a68ba8bfbca"
+                  },
+                  " "
+                ]
+              },
+              {
+                "text": [
+                  "summarise problem",
+                  {
+                    "variableID": "68ea9179c3ed9a68ba8bff8a"
+                  },
+                  " "
+                ]
+              }
+            ],
+            "maxChunks": 3,
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ea920e829d70a09d4dee4f",
+                  "id": "68ea8f160550f96c85c4d62f",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          2022.54,
+                          43.06
+                        ]
+                      },
+                      {
+                        "point": [
+                          2114.34,
+                          43.06
+                        ]
+                      },
+                      {
+                        "point": [
+                          2114.34,
+                          -36.45
+                        ]
+                      },
+                      {
+                        "point": [
+                          2206.14,
+                          -36.45
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "variableID": "68ea91e5c3ed9a68ba8bff99"
+          },
+          "nodeID": "68ea8f160550f96c85c4d62e"
+        },
+        "68ea920e829d70a09d4dee4f": {
+          "type": "response-prompt",
+          "data": {
+            "name": "Untitled prompt",
+            "promptID": "68ea920cb2b30331f9df1723",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ea920e829d70a09d4dee50"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ea920e829d70a09d4dee4f",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "68ea920e829d70a09d4dee51": {
+          "type": "block",
+          "data": {
+            "name": "Generate Answers from chunks",
+            "steps": [
+              "68ea920e829d70a09d4dee4f"
+            ],
+            "color": "",
+            "triggers": []
+          },
+          "nodeID": "68ea920e829d70a09d4dee51",
+          "coords": [
+            2372.3194011396427,
+            -115.27082837379001
+          ]
+        },
+        "68ebda826c889eda5aff2c7e": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebda826c889eda5aff2c7f"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "68ebda8fb2dd31782db51474"
+          },
+          "nodeID": "68ebda826c889eda5aff2c7e"
+        },
+        "68ebdaee6c889eda5aff2c96": {
+          "type": "choice-v2",
+          "data": {
+            "name": "Choice",
+            "items": [
+              {
+                "id": "cmgnxpmre00y8358dq284423h",
+                "intentID": "68ebdb53b2dd31782db5150d",
+                "rules": [],
+                "button": null,
+                "automaticReprompt": null
+              },
+              {
+                "id": "cmgnxrtrk00zi358dcz6d8qia",
+                "intentID": "68ebdbb6b2dd31782db5153c",
+                "rules": [],
+                "button": null,
+                "automaticReprompt": null
+              }
+            ],
+            "listenForOtherTriggers": true,
+            "portsV2": {
+              "byKey": {
+                "cmgnxpmre00y8358dq284423h": {
+                  "id": "68ebdaf06c889eda5aff2c99",
+                  "target": "68ebdbfd6c889eda5aff2ca4",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          2128.13,
+                          473.53
+                        ]
+                      },
+                      {
+                        "point": [
+                          2338.64,
+                          473.53
+                        ],
+                        "locked": true
+                      },
+                      {
+                        "point": [
+                          2171.14,
+                          353.53853402975705
+                        ],
+                        "locked": true
+                      },
+                      {
+                        "point": [
+                          2587.7884313627223,
+                          331.03853402975705
+                        ]
+                      }
+                    ]
+                  }
+                },
+                "cmgnxrtrk00zi358dcz6d8qia": {
+                  "id": "68ebdb576c889eda5aff2c9e",
+                  "target": "68ebdcb76c889eda5aff2cb8",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          2128.13,
+                          527.77
+                        ]
+                      },
+                      {
+                        "point": [
+                          2347.78,
+                          527.77
+                        ]
+                      },
+                      {
+                        "point": [
+                          2347.78,
+                          435.81
+                        ]
+                      },
+                      {
+                        "point": [
+                          2567.43,
+                          435.81
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                },
+                "else": {
+                  "id": "68ebdbd26c889eda5aff2ca2",
+                  "target": null,
+                  "type": "else"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "noMatch": {
+              "repromptID": "68ebdbd0b2dd31782db51553",
+              "path": true
+            }
+          },
+          "nodeID": "68ebdaee6c889eda5aff2c96"
+        },
+        "68ebdbfd6c889eda5aff2ca4": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgnxwv010155358dz2nnefiu",
+                "type": "value",
+                "label": null,
+                "value": [
+                  {
+                    "text": [
+                      "House"
+                    ]
+                  }
+                ],
+                "variableID": "68ebdc6eb2dd31782db515cf"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ebdd116c889eda5aff2cc7",
+                  "id": "68ebdbfd6c889eda5aff2ca5",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdbfd6c889eda5aff2ca4"
+        },
+        "68ebdbfd6c889eda5aff2ca6": {
+          "type": "block",
+          "data": {
+            "name": "New Block 9",
+            "steps": [
+              "68ebdbfd6c889eda5aff2ca4"
+            ]
+          },
+          "nodeID": "68ebdbfd6c889eda5aff2ca6",
+          "coords": [
+            2753.971033336477,
+            252.22478083493888
+          ]
+        },
+        "68ebdcb76c889eda5aff2cb5": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgnxwv010155358dz2nnefiu",
+                "type": "value",
+                "label": null,
+                "value": [
+                  {
+                    "text": [
+                      "Appartment"
+                    ]
+                  }
+                ],
+                "variableID": "68ebdc6eb2dd31782db515cf"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ebdd116c889eda5aff2cc7",
+                  "id": "68ebdcb76c889eda5aff2cb6",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdcb76c889eda5aff2cb5"
+        },
+        "68ebdcb76c889eda5aff2cb8": {
+          "type": "block",
+          "data": {
+            "name": "New Block 9 copy",
+            "color": "",
+            "steps": [
+              "68ebdcb76c889eda5aff2cb5"
+            ]
+          },
+          "nodeID": "68ebdcb76c889eda5aff2cb8",
+          "coords": [
+            2732.429562759038,
+            408.8130389829644
+          ]
+        },
+        "68ebdd116c889eda5aff2cc5": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68ebdd11b2dd31782db51612",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebdd116c889eda5aff2cc6"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdd116c889eda5aff2cc5"
+        },
+        "68ebdd116c889eda5aff2cc7": {
+          "type": "block",
+          "data": {
+            "name": "New Block 11",
+            "steps": [
+              "68ebdd116c889eda5aff2cc5",
+              "68ebdd446c889eda5aff2cd0"
+            ]
+          },
+          "nodeID": "68ebdd116c889eda5aff2cc7",
+          "coords": [
+            3187.8584594255844,
+            275.17929909794606
+          ]
+        },
+        "68ebdd816c889eda5aff2cdf": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgny61ng01g8358du2nq2jwp",
+                "type": "prompt",
+                "label": null,
+                "value": "68ebddf1ef97555f3bcab08e",
+                "variableID": "68ebdef5b2dd31782db516f6"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebdd816c889eda5aff2ce0",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdd816c889eda5aff2cdf"
+        },
+        "68ebdd816c889eda5aff2ce1": {
+          "type": "block",
+          "data": {
+            "name": "New Block 12",
+            "steps": [
+              "68ebdd816c889eda5aff2cdf",
+              "68ebdfd76c889eda5aff2cff"
+            ]
+          },
+          "nodeID": "68ebdd816c889eda5aff2ce1",
+          "coords": [
+            3613.219634962694,
+            283.6742842784192
+          ]
+        },
+        "68ebdd446c889eda5aff2cd0": {
+          "type": "capture-v3",
+          "data": {
+            "name": "Capture",
+            "capture": {
+              "type": "user-reply",
+              "variableID": "last_utterance"
+            },
+            "listenForOtherTriggers": false,
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "",
+                  "target": "68ebdd816c889eda5aff2cdf",
+                  "id": "68ebdd446c889eda5aff2cd1",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdd446c889eda5aff2cd0"
+        },
+        "68ebdfd76c889eda5aff2cff": {
+          "type": "code",
+          "data": {
+            "name": "",
+            "code": "property_size = Number(property_size)",
+            "paths": [],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "68ebe0116c889eda5aff2d06",
+                  "id": "68ebdfd76c889eda5aff2d00",
+                  "data": {}
+                },
+                "fail": {
+                  "type": "fail",
+                  "target": "68ebe05f6c889eda5aff2d0f",
+                  "id": "68ebdfd76c889eda5aff2d01",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          3447.04,
+                          547.27
+                        ],
+                        "reversed": true
+                      },
+                      {
+                        "point": [
+                          3392.88,
+                          547.27
+                        ]
+                      },
+                      {
+                        "point": [
+                          3392.88,
+                          703.57
+                        ]
+                      },
+                      {
+                        "point": [
+                          3416.88,
+                          703.57
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebdfd76c889eda5aff2cff"
+        },
+        "68ebe0116c889eda5aff2d06": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68ebe010b2dd31782db5171c",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebe0116c889eda5aff2d07"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebe0116c889eda5aff2d06"
+        },
+        "68ebe0116c889eda5aff2d08": {
+          "type": "block",
+          "data": {
+            "name": "New Block 13",
+            "steps": [
+              "68ebe0116c889eda5aff2d06",
+              "68ebe3956c889eda5aff2d20",
+              "68ebedf56c889eda5aff2d26"
+            ]
+          },
+          "nodeID": "68ebe0116c889eda5aff2d08",
+          "coords": [
+            4163.073681312517,
+            307.82336138750384
+          ]
+        },
+        "68ebe05f6c889eda5aff2d0f": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebe05f6c889eda5aff2d10"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebe05f6c889eda5aff2d0f"
+        },
+        "68ebe05f6c889eda5aff2d11": {
+          "type": "block",
+          "data": {
+            "name": "New Block 14",
+            "steps": [
+              "68ebe05f6c889eda5aff2d0f"
+            ]
+          },
+          "nodeID": "68ebe05f6c889eda5aff2d11",
+          "coords": [
+            3583.065640002739,
+            624.7497646108072
+          ]
+        },
+        "68ebe3956c889eda5aff2d20": {
+          "type": "api-v2",
+          "data": {
+            "name": "",
+            "url": [
+              {
+                "text": [
+                  "https://api-d7b62b.stack.tryrelevance.com/latest/studios/576af11d-3396-4dc2-998c-67a4061be821/trigger_webhook?project=4e05a82a-09cc-41bf-be02-38fcddb0c913"
+                ]
+              }
+            ],
+            "headers": [
+              {
+                "id": "cmgnz32u501u1358dbde9vl95",
+                "key": "Authorization",
+                "value": [
+                  {
+                    "text": [
+                      "4e05a82a-09cc-41bf-be02-38fcddb0c913:sk-MDFiNjBmYzYtYjQxMy00MDg5LWIzODctYmEwNTIyYjk3OTg3"
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgnz215i01tq358d71qys38g",
+                "key": "Content-Type",
+                "value": [
+                  {
+                    "text": [
+                      "application/json"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "httpMethod": "post",
+            "queryParameters": [],
+            "responseMappings": [
+              {
+                "id": "cmgo0k9p3027v358dyyu91txl",
+                "path": "answer",
+                "variableID": "68ebeda4b2dd31782db51fad"
+              }
+            ],
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ebe3956c889eda5aff2d21"
+                },
+                "fail": {
+                  "type": "fail",
+                  "target": null,
+                  "id": "68ebe3956c889eda5aff2d22"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "body": {
+              "type": "raw-input",
+              "contentType": "text",
+              "content": [
+                "{\"property_type\":\"",
+                {
+                  "variableID": "68ebdc6eb2dd31782db515cf"
+                },
+                "\",\"square_footage\":",
+                {
+                  "variableID": "68ebdef5b2dd31782db516f6"
+                },
+                "}"
+              ]
+            }
+          },
+          "nodeID": "68ebe3956c889eda5aff2d20"
+        },
+        "68ebedf56c889eda5aff2d26": {
+          "type": "response-prompt",
+          "data": {
+            "name": "Untitled prompt",
+            "promptID": "68ebedf6ef97555f3bcab0ac",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ef8861d951139475e4cca4",
+                  "id": "68ebedf56c889eda5aff2d27",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          4329.26,
+                          569.46
+                        ]
+                      },
+                      {
+                        "point": [
+                          4365.08,
+                          569.46
+                        ]
+                      },
+                      {
+                        "point": [
+                          4365.08,
+                          366.89
+                        ]
+                      },
+                      {
+                        "point": [
+                          4400.9,
+                          366.89
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ebedf56c889eda5aff2d26"
+        },
+        "68ef8861d951139475e4cca2": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ef8861d951139475e4cca3"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "68ef8880a769a185cc42b168"
+          },
+          "nodeID": "68ef8861d951139475e4cca2"
+        },
+        "68ef8861d951139475e4cca4": {
+          "type": "block",
+          "data": {
+            "name": "New Block 15",
+            "steps": [
+              "68ef8861d951139475e4cca2",
+              "68ef8970d951139475e4ccac"
+            ],
+            "color": ""
+          },
+          "nodeID": "68ef8861d951139475e4cca4",
+          "coords": [
+            4565.89510988394,
+            339.8947899589323
+          ]
+        },
+        "68ef8970d951139475e4ccac": {
+          "type": "capture-v3",
+          "data": {
+            "name": "Capture",
+            "capture": {
+              "type": "user-reply",
+              "variableID": "last_utterance"
+            },
+            "listenForOtherTriggers": false,
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ef89f7d951139475e4ccb2",
+                  "id": "68ef8970d951139475e4ccad",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          4732.08,
+                          520.44
+                        ]
+                      },
+                      {
+                        "point": [
+                          4776.86,
+                          520.44
+                        ]
+                      },
+                      {
+                        "point": [
+                          4776.86,
+                          402.46
+                        ]
+                      },
+                      {
+                        "point": [
+                          4821.64,
+                          402.46
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ef8970d951139475e4ccac"
+        },
+        "68ef89f7d951139475e4ccb2": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgs7tvgn004o3589xi5zavu0",
+                "type": "prompt",
+                "label": null,
+                "value": "68efce219d6eb8a1cd68e629",
+                "variableID": "last_response"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68ef89f7d951139475e4ccb3"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68ef89f7d951139475e4ccb2"
+        },
+        "68ef89f7d951139475e4ccb4": {
+          "type": "block",
+          "data": {
+            "name": "New Block 16",
+            "steps": [
+              "68ef89f7d951139475e4ccb2",
+              "68efcf4290086c7f9a3e5938"
+            ]
+          },
+          "nodeID": "68ef89f7d951139475e4ccb4",
+          "coords": [
+            4987.819744544928,
+            323.639821090199
+          ]
+        },
+        "68efcf4290086c7f9a3e5938": {
+          "type": "condition-v3",
+          "data": {
+            "name": "",
+            "noMatch": {
+              "path": true,
+              "repromptID": null
+            },
+            "condition": {
+              "type": "logic",
+              "items": [
+                {
+                  "id": "cmgs80a5u007g35895sev6iyr",
+                  "value": {
+                    "type": "value-variable",
+                    "matchAll": true,
+                    "assertions": [
+                      {
+                        "lhs": {
+                          "variableID": "last_response",
+                          "path": ""
+                        },
+                        "rhs": [
+                          {
+                            "text": [
+                              "RETRY"
+                            ]
+                          }
+                        ],
+                        "key": "cmgs80a5u007h3589u3vo16ny",
+                        "operation": "not_contains"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efcf4290086c7f9a3e5939"
+                },
+                "else": {
+                  "id": "68efcf8f90086c7f9a3e593f",
+                  "target": "68efd0ab90086c7f9a3e595c",
+                  "type": "else",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          5154,
+                          566.37
+                        ]
+                      },
+                      {
+                        "point": [
+                          5225.54,
+                          566.37
+                        ]
+                      },
+                      {
+                        "point": [
+                          5225.54,
+                          896.58
+                        ]
+                      },
+                      {
+                        "point": [
+                          5201.54,
+                          896.58
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ],
+                    "color": "#dc8879"
+                  }
+                },
+                "cmgs80a5u007g35895sev6iyr": {
+                  "id": "68efcf4690086c7f9a3e593d",
+                  "target": "68efcf9a90086c7f9a3e5941",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          5154,
+                          504.59
+                        ]
+                      },
+                      {
+                        "point": [
+                          5178,
+                          504.59
+                        ]
+                      },
+                      {
+                        "point": [
+                          5178,
+                          460.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          5155.03,
+                          460.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          5155.03,
+                          415.85
+                        ]
+                      },
+                      {
+                        "point": [
+                          5179.03,
+                          415.85
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efcf4290086c7f9a3e5938"
+        },
+        "68efcf9a90086c7f9a3e5941": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efcf9b006b47bf6a871092",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efcf9a90086c7f9a3e5942"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efcf9a90086c7f9a3e5941"
+        },
+        "68efcf9a90086c7f9a3e5943": {
+          "type": "block",
+          "data": {
+            "name": "New Block 17",
+            "steps": [
+              "68efcf9a90086c7f9a3e5941",
+              "68efcfcd90086c7f9a3e594a"
+            ],
+            "color": ""
+          },
+          "nodeID": "68efcf9a90086c7f9a3e5943",
+          "coords": [
+            5345.207178278186,
+            337.0326782330562
+          ]
+        },
+        "68efcfcd90086c7f9a3e594a": {
+          "type": "choice-v2",
+          "data": {
+            "name": "Choice",
+            "items": [
+              {
+                "id": "cmgs84blh00bm35896uiq3hm3",
+                "intentID": "6797c2660cfd6c00ccbeddd1",
+                "rules": [],
+                "button": null,
+                "automaticReprompt": null
+              },
+              {
+                "id": "cmgs84hxe00c835895emqgv86",
+                "intentID": "6797c2110cfd6c00ccbedd9f",
+                "rules": [],
+                "button": null,
+                "automaticReprompt": null
+              }
+            ],
+            "listenForOtherTriggers": true,
+            "portsV2": {
+              "byKey": {
+                "cmgs84blh00bm35896uiq3hm3": {
+                  "id": "68efd00290086c7f9a3e594d",
+                  "target": "68efd23b90086c7f9a3e596e",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          5511.39,
+                          476.09
+                        ]
+                      },
+                      {
+                        "point": [
+                          5604.57,
+                          476.09
+                        ]
+                      },
+                      {
+                        "point": [
+                          5604.57,
+                          393.72
+                        ]
+                      },
+                      {
+                        "point": [
+                          5697.75,
+                          393.72
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                },
+                "cmgs84hxe00c835895emqgv86": {
+                  "id": "68efd00b90086c7f9a3e594f",
+                  "target": "68efd01590086c7f9a3e5951",
+                  "type": "",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          5511.39,
+                          530.33
+                        ]
+                      },
+                      {
+                        "point": [
+                          5632.24,
+                          530.33
+                        ]
+                      },
+                      {
+                        "point": [
+                          5632.24,
+                          740.29
+                        ]
+                      },
+                      {
+                        "point": [
+                          5608.24,
+                          740.29
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ],
+                    "color": "#dc8879"
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efcfcd90086c7f9a3e594a"
+        },
+        "68efd01590086c7f9a3e5951": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efd015006b47bf6a8710b7",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ef8970d951139475e4ccac",
+                  "id": "68efd01590086c7f9a3e5952",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          5275.88,
+                          748.08
+                        ],
+                        "reversed": true
+                      },
+                      {
+                        "point": [
+                          5003.98,
+                          748.08
+                        ]
+                      },
+                      {
+                        "point": [
+                          5003.98,
+                          513.06
+                        ]
+                      },
+                      {
+                        "point": [
+                          4732.08,
+                          513.06
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ],
+                    "color": "#dc8879"
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efd01590086c7f9a3e5951"
+        },
+        "68efd01590086c7f9a3e5953": {
+          "type": "block",
+          "data": {
+            "name": "New Block 18",
+            "steps": [
+              "68efd01590086c7f9a3e5951"
+            ],
+            "color": "#dc8879"
+          },
+          "nodeID": "68efd01590086c7f9a3e5953",
+          "coords": [
+            5442.05889772574,
+            661.4753066654212
+          ]
+        },
+        "68efd0ab90086c7f9a3e595c": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efd0ab006b47bf6a87111d",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68ef8970d951139475e4ccac",
+                  "id": "68efd0ab90086c7f9a3e595d",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          4869.18,
+                          932.54
+                        ],
+                        "reversed": true
+                      },
+                      {
+                        "point": [
+                          4800.63,
+                          932.54
+                        ]
+                      },
+                      {
+                        "point": [
+                          4800.63,
+                          513.06
+                        ]
+                      },
+                      {
+                        "point": [
+                          4732.08,
+                          513.06
+                        ],
+                        "reversed": true,
+                        "allowedToTop": false
+                      }
+                    ],
+                    "color": "#dc8879"
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efd0ab90086c7f9a3e595c"
+        },
+        "68efd0ab90086c7f9a3e595e": {
+          "type": "block",
+          "data": {
+            "name": "New Block 19",
+            "steps": [
+              "68efd0ab90086c7f9a3e595c"
+            ],
+            "color": "#dc8879"
+          },
+          "nodeID": "68efd0ab90086c7f9a3e595e",
+          "coords": [
+            5035.357744854672,
+            817.7618309317669
+          ]
+        },
+        "68efd23b90086c7f9a3e596e": {
+          "type": "set-v3",
+          "data": {
+            "name": "",
+            "items": [
+              {
+                "id": "cmgs8gl2r00n23589lp9dru18",
+                "type": "prompt",
+                "label": null,
+                "value": "68efd2a99d6eb8a1cd68e638",
+                "variableID": "68efd25e006b47bf6a8711b0"
+              },
+              {
+                "id": "cmgs8lt0e00sh358981lfahbp",
+                "type": "prompt",
+                "label": null,
+                "value": "68efd37f9d6eb8a1cd68e63e",
+                "variableID": "68efd347006b47bf6a871202"
+              }
+            ],
+            "label": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68efd40790086c7f9a3e597b",
+                  "id": "68efd23b90086c7f9a3e596f",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efd23b90086c7f9a3e596e"
+        },
+        "68efd23b90086c7f9a3e5970": {
+          "type": "block",
+          "data": {
+            "name": "New Block 20",
+            "steps": [
+              "68efd23b90086c7f9a3e596e"
+            ]
+          },
+          "nodeID": "68efd23b90086c7f9a3e5970",
+          "coords": [
+            5863.929173426095,
+            314.90468807462304
+          ]
+        },
+        "68efd40790086c7f9a3e597b": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efd407006b47bf6a87122e",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efd40790086c7f9a3e597c"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efd40790086c7f9a3e597b"
+        },
+        "68efd40790086c7f9a3e597d": {
+          "type": "block",
+          "data": {
+            "name": "New Block 21",
+            "steps": [
+              "68efd40790086c7f9a3e597b",
+              "68efd58c90086c7f9a3e5984"
+            ]
+          },
+          "nodeID": "68efd40790086c7f9a3e597d",
+          "coords": [
+            6562.549430122524,
+            216.11680888640922
+          ]
+        },
+        "68efd58c90086c7f9a3e5984": {
+          "type": "api-v2",
+          "data": {
+            "name": "",
+            "url": [
+              {
+                "text": [
+                  "https://hook.eu2.make.com/3tr9a5mqrvfbgcfa8n3ckf7fm3nodbs5"
+                ]
+              }
+            ],
+            "headers": [],
+            "httpMethod": "get",
+            "queryParameters": [
+              {
+                "id": "cmgs9583u011a35899qfaslwb",
+                "key": "First Question",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68ea8481c3ed9a68ba8bfbca"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs93y7v010o3589zpljhn33",
+                "key": "Quoted proces",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68ebeda4b2dd31782db51fad"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs93mtd010i3589v2i0520h",
+                "key": "Property size",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68ebdef5b2dd31782db516f6"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs93cfi010c3589ynte27vh",
+                "key": "Property type",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68ebdc6eb2dd31782db515cf"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs92sna01023589irid7sqt",
+                "key": "Phone Number",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68efd347006b47bf6a871202"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs92fju00zw3589ydbgt79f",
+                "key": "Name",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "68efd25e006b47bf6a8711b0"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "cmgs90l1w00yu35898c5oq9no",
+                "key": "Timestamp",
+                "value": [
+                  {
+                    "text": [
+                      "",
+                      {
+                        "variableID": "timestamp"
+                      },
+                      ""
+                    ]
+                  }
+                ]
+              }
+            ],
+            "responseMappings": [],
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "68efda4190086c7f9a3e598a",
+                  "id": "68efd58c90086c7f9a3e5985",
+                  "data": {}
+                },
+                "fail": {
+                  "id": "68efda6f90086c7f9a3e5994",
+                  "target": "68efda8590086c7f9a3e5997",
+                  "type": "fail",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          6728.73,
+                          511.51
+                        ]
+                      },
+                      {
+                        "point": [
+                          6801.17,
+                          511.51
+                        ]
+                      },
+                      {
+                        "point": [
+                          6801.17,
+                          689.22
+                        ]
+                      },
+                      {
+                        "point": [
+                          6873.61,
+                          689.22
+                        ],
+                        "allowedToTop": false
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "fallback": {
+              "path": true,
+              "pathLabel": "Failure"
+            }
+          },
+          "nodeID": "68efd58c90086c7f9a3e5984"
+        },
+        "68efda4190086c7f9a3e598a": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efda41006b47bf6a871365",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efda4190086c7f9a3e598b"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efda4190086c7f9a3e598a"
+        },
+        "68efda4190086c7f9a3e598c": {
+          "type": "block",
+          "data": {
+            "name": "New Block 22",
+            "steps": [
+              "68efda4190086c7f9a3e598a"
+            ]
+          },
+          "nodeID": "68efda4190086c7f9a3e598c",
+          "coords": [
+            7264.026829676096,
+            101.83109460069493
+          ]
+        },
+        "68efda8590086c7f9a3e5997": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "68efda85006b47bf6a871371",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "68efda8590086c7f9a3e5998"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "68efda8590086c7f9a3e5997"
+        },
+        "68efda8590086c7f9a3e5999": {
+          "type": "block",
+          "data": {
+            "name": "New Block 23",
+            "steps": [
+              "68efda8590086c7f9a3e5997"
+            ],
+            "color": "#CB627B"
+          },
+          "nodeID": "68efda8590086c7f9a3e5999",
+          "coords": [
+            7039.789943515384,
+            610.4025231721231
+          ]
+        }
+      },
+      "offsetX": 725.175573838393,
+      "offsetY": 197.42952445042124,
+      "modified": 1701833501,
+      "creatorID": 1817788,
+      "variables": [],
+      "menuItems": [
+        {
+          "type": "NODE",
+          "sourceID": "start00000000000000000000"
+        }
+      ],
+      "menuNodeIDs": [],
+      "intentStepIDs": [],
+      "_id": "68ea82f8c3ed9a68ba8bfaeb",
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "versionID": "68ea82f8c3ed9a68ba8bfae8"
+    }
+  },
+  "flows": [],
+  "entities": [],
+  "entityVariants": [],
+  "intents": [
+    {
+      "id": "None",
+      "name": "None",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": null,
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedd9f",
+      "name": "No",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "Trigger this intent then the user responds negatively",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd1",
+      "name": "Yes",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "Trigger this intent when the user responds positively.",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdb53b2dd31782db5150d",
+      "name": "House",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "The user's property typr is a house",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-10-12T16:46:11.000Z",
+      "updatedAt": "2025-10-12T16:46:11.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdbb6b2dd31782db5153c",
+      "name": "Apartment",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "The user's property  type is an apartment",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2025-10-12T16:47:50.000Z",
+      "updatedAt": "2025-10-12T16:47:50.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "utterances": [
+    {
+      "id": "6797c2110cfd6c00ccbedda0",
+      "text": [
+        {
+          "text": [
+            "I'm good"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda1",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda2",
+      "text": [
+        {
+          "text": [
+            "I think I'm good thanks"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda3",
+      "text": [
+        {
+          "text": [
+            "Definitely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda4",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda5",
+      "text": [
+        {
+          "text": [
+            "Under no circumstances"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda6",
+      "text": [
+        {
+          "text": [
+            "Not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda7",
+      "text": [
+        {
+          "text": [
+            "Nope, not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda8",
+      "text": [
+        {
+          "text": [
+            "No way"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda9",
+      "text": [
+        {
+          "text": [
+            "By no means"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddaa",
+      "text": [
+        {
+          "text": [
+            "Not in the slightest"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddab",
+      "text": [
+        {
+          "text": [
+            "No chance"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddac",
+      "text": [
+        {
+          "text": [
+            "Absolutely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddad",
+      "text": [
+        {
+          "text": [
+            "Not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddae",
+      "text": [
+        {
+          "text": [
+            "Negative"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddaf",
+      "text": [
+        {
+          "text": [
+            "Sorry, no"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb0",
+      "text": [
+        {
+          "text": [
+            "Definitely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb1",
+      "text": [
+        {
+          "text": [
+            "That's wrong"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb2",
+      "text": [
+        {
+          "text": [
+            "Incorrect"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb3",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb4",
+      "text": [
+        {
+          "text": [
+            "No"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd2",
+      "text": [
+        {
+          "text": [
+            "Definitely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd3",
+      "text": [
+        {
+          "text": [
+            "Indeed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd4",
+      "text": [
+        {
+          "text": [
+            "Of course"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd5",
+      "text": [
+        {
+          "text": [
+            "Certainly"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd6",
+      "text": [
+        {
+          "text": [
+            "Without question"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd7",
+      "text": [
+        {
+          "text": [
+            "Sure"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd8",
+      "text": [
+        {
+          "text": [
+            "Definitely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd9",
+      "text": [
+        {
+          "text": [
+            "You bet"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddda",
+      "text": [
+        {
+          "text": [
+            "Without a doubt"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddb",
+      "text": [
+        {
+          "text": [
+            "By all means"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddc",
+      "text": [
+        {
+          "text": [
+            "Agreed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddd",
+      "text": [
+        {
+          "text": [
+            "Absolutely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddde",
+      "text": [
+        {
+          "text": [
+            "That's correct"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddf",
+      "text": [
+        {
+          "text": [
+            "Indeed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedde0",
+      "text": [
+        {
+          "text": [
+            "Affirmative"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedde1",
+      "text": [
+        {
+          "text": [
+            "You are right"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c3060cfd6c00ccbede5c",
+      "text": [
+        {
+          "text": [
+            "Correct"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c3080cfd6c00ccbede5d",
+      "text": [
+        {
+          "text": [
+            "Yep"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "6797c3090cfd6c00ccbede5e",
+      "text": [
+        {
+          "text": [
+            "Yes"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2025-10-11T16:16:56.000Z"
+    },
+    {
+      "id": "68ebdb53b2dd31782db5150e",
+      "text": [
+        {
+          "text": [
+            "House"
+          ]
+        }
+      ],
+      "intentID": "68ebdb53b2dd31782db5150d",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:46:11.000Z"
+    },
+    {
+      "id": "68ebdb53b2dd31782db5150f",
+      "text": [
+        {
+          "text": [
+            "Home"
+          ]
+        }
+      ],
+      "intentID": "68ebdb53b2dd31782db5150d",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:46:11.000Z"
+    },
+    {
+      "id": "68ebdb53b2dd31782db51510",
+      "text": [
+        {
+          "text": [
+            "Family home"
+          ]
+        }
+      ],
+      "intentID": "68ebdb53b2dd31782db5150d",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:46:11.000Z"
+    },
+    {
+      "id": "68ebdb53b2dd31782db51511",
+      "text": [
+        {
+          "text": [
+            "Residence"
+          ]
+        }
+      ],
+      "intentID": "68ebdb53b2dd31782db5150d",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:46:11.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db5153d",
+      "text": [
+        {
+          "text": [
+            "Apartment"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db5153e",
+      "text": [
+        {
+          "text": [
+            "penthouse"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db5153f",
+      "text": [
+        {
+          "text": [
+            "loft"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db51540",
+      "text": [
+        {
+          "text": [
+            "duplex"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db51541",
+      "text": [
+        {
+          "text": [
+            "studio apartment"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    },
+    {
+      "id": "68ebdbb6b2dd31782db51542",
+      "text": [
+        {
+          "text": [
+            "condominium"
+          ]
+        }
+      ],
+      "intentID": "68ebdbb6b2dd31782db5153c",
+      "language": "en-us",
+      "createdAt": "2025-10-12T16:47:50.000Z"
+    }
+  ],
+  "requiredEntities": [],
+  "folders": [],
+  "responses": [
+    {
+      "id": "68ea83bbc3ed9a68ba8bfba3",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-11T16:20:11.000Z",
+      "updatedAt": "2025-10-11T16:20:38.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea85e4c3ed9a68ba8bfc31",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-11T16:29:24.000Z",
+      "updatedAt": "2025-10-11T16:29:34.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea86d4c3ed9a68ba8bfc5b",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-11T16:33:24.000Z",
+      "updatedAt": "2025-10-11T16:33:57.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebe010b2dd31782db5171c",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-12T17:06:25.000Z",
+      "updatedAt": "2025-10-12T17:06:41.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebda75b2dd31782db51462",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-12T16:42:29.000Z",
+      "updatedAt": "2025-10-12T16:42:37.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebda8fb2dd31782db51474",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-12T16:42:56.000Z",
+      "updatedAt": "2025-10-12T16:43:00.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdbd0b2dd31782db51553",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-12T16:48:16.000Z",
+      "updatedAt": "2025-10-12T16:48:41.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdd11b2dd31782db51612",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-12T16:53:37.000Z",
+      "updatedAt": "2025-10-12T16:53:49.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ef8880a769a185cc42b168",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T11:41:52.000Z",
+      "updatedAt": "2025-10-15T11:42:24.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd407006b47bf6a87122e",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T17:04:08.000Z",
+      "updatedAt": "2025-10-15T17:04:22.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efda41006b47bf6a871365",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T17:30:42.000Z",
+      "updatedAt": "2025-10-15T17:30:52.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efda85006b47bf6a871371",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T17:31:49.000Z",
+      "updatedAt": "2025-10-15T17:32:06.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efcf9b006b47bf6a871092",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T16:45:15.000Z",
+      "updatedAt": "2025-10-15T16:45:50.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd015006b47bf6a8710b7",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T16:47:18.000Z",
+      "updatedAt": "2025-10-15T16:47:49.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd0ab006b47bf6a87111d",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T16:49:47.000Z",
+      "updatedAt": "2025-10-15T16:50:40.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd17c9d6eb8a1cd68e632",
+      "name": "",
+      "createdByID": 1817788,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2025-10-15T16:53:17.000Z",
+      "updatedAt": "2025-10-15T16:53:17.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "responseMessages": [
+    {
+      "id": "68ea85e4c3ed9a68ba8bfc33",
+      "discriminatorID": "68ea85e4c3ed9a68ba8bfc32",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "68ea9179c3ed9a68ba8bff8a"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-11T16:29:24.000Z"
+    },
+    {
+      "id": "68ea86d4c3ed9a68ba8bfc5d",
+      "discriminatorID": "68ea86d4c3ed9a68ba8bfc5c",
+      "text": [
+        {
+          "text": [
+            "sorry, i could'nt understand. can you answer me in yes or no"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-11T16:33:24.000Z"
+    },
+    {
+      "id": "68ea8736c3ed9a68ba8bfc7b",
+      "discriminatorID": "68ea86d4c3ed9a68ba8bfc5c",
+      "text": [
+        {
+          "text": [
+            "apologies, I didn't catch that. Can you respond with a yes or no?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-11T16:35:02.000Z"
+    },
+    {
+      "id": "68ea83bbc3ed9a68ba8bfba5",
+      "discriminatorID": "68ea83bbc3ed9a68ba8bfba4",
+      "text": [
+        {
+          "text": [
+            "Hey welcome to conor's cleaning service how can i help you today!"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-11T16:20:11.000Z"
+    },
+    {
+      "id": "68ebda8fb2dd31782db51476",
+      "discriminatorID": "68ebda8fb2dd31782db51475",
+      "text": [
+        {
+          "text": [
+            "Is the property a house or an\r\napartment?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-12T16:42:56.000Z"
+    },
+    {
+      "id": "68ebda75b2dd31782db51464",
+      "discriminatorID": "68ebda75b2dd31782db51463",
+      "text": [
+        {
+          "text": [
+            "Ok sure to give you an instant quote I\r\njust need the property type and size\r\nin square feet\r\n"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-12T16:42:29.000Z"
+    },
+    {
+      "id": "68ebdbd0b2dd31782db51555",
+      "discriminatorID": "68ebdbd0b2dd31782db51554",
+      "text": [
+        {
+          "text": [
+            "Sorry, i didn't get that, is it house or appartment"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-12T16:48:16.000Z"
+    },
+    {
+      "id": "68ebdd11b2dd31782db51614",
+      "discriminatorID": "68ebdd11b2dd31782db51613",
+      "text": [
+        {
+          "text": [
+            "How many sq feet is it"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-12T16:53:37.000Z"
+    },
+    {
+      "id": "68ebe010b2dd31782db5171e",
+      "discriminatorID": "68ebe010b2dd31782db5171d",
+      "text": [
+        {
+          "text": [
+            "one sec while i generate your quote "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-12T17:06:25.000Z"
+    },
+    {
+      "id": "68ee3bd1f5cf400fbdd564b5",
+      "discriminatorID": "68ea83bbc3ed9a68ba8bfba4",
+      "text": [
+        {
+          "text": [
+            "Welcome to Conor's cleaning service, how can I assist you today?"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-14T12:02:26.000Z"
+    },
+    {
+      "id": "68ef8880a769a185cc42b16a",
+      "discriminatorID": "68ef8880a769a185cc42b169",
+      "text": [
+        {
+          "text": [
+            "Please provide your Name and phone number ,so our team can call you back"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T11:41:52.000Z"
+    },
+    {
+      "id": "68efcf9b006b47bf6a871094",
+      "discriminatorID": "68efcf9b006b47bf6a871093",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "last_response"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T16:45:15.000Z"
+    },
+    {
+      "id": "68efd015006b47bf6a8710b9",
+      "discriminatorID": "68efd015006b47bf6a8710b8",
+      "text": [
+        {
+          "text": [
+            "So, could you please tell me again tour Name & Phone no."
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T16:47:18.000Z"
+    },
+    {
+      "id": "68efd0ab006b47bf6a87111f",
+      "discriminatorID": "68efd0ab006b47bf6a87111e",
+      "text": [
+        {
+          "text": [
+            "Sorry I didn't get that, could you please tell me again your name & phone no."
+          ]
+        },
+        {
+          "text": [
+            "so, our team can reach out to you"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T16:49:47.000Z"
+    },
+    {
+      "id": "68efd17c9d6eb8a1cd68e634",
+      "discriminatorID": "68efd17c9d6eb8a1cd68e633",
+      "text": [
+        {
+          "text": [
+            "So, could you please tell me again tour Name & Phone no."
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T16:53:17.000Z"
+    },
+    {
+      "id": "68efd407006b47bf6a871230",
+      "discriminatorID": "68efd407006b47bf6a87122f",
+      "text": [
+        {
+          "text": [
+            "Great, let me add this into our system "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T17:04:08.000Z"
+    },
+    {
+      "id": "68efda41006b47bf6a871367",
+      "discriminatorID": "68efda41006b47bf6a871366",
+      "text": [
+        {
+          "text": [
+            "All done ! thank you"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T17:30:42.000Z"
+    },
+    {
+      "id": "68efda85006b47bf6a871373",
+      "discriminatorID": "68efda85006b47bf6a871372",
+      "text": [
+        {
+          "text": [
+            "Damn it! something went wrong"
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2025-10-15T17:31:49.000Z"
+    }
+  ],
+  "responseDiscriminators": [
+    {
+      "id": "68ea83bbc3ed9a68ba8bfba4",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ea83bbc3ed9a68ba8bfba3",
+      "variantOrder": [
+        "68ea83bbc3ed9a68ba8bfba5",
+        "68ee3bd1f5cf400fbdd564b5"
+      ],
+      "createdAt": "2025-10-11T16:20:11.000Z"
+    },
+    {
+      "id": "68ea85e4c3ed9a68ba8bfc32",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ea85e4c3ed9a68ba8bfc31",
+      "variantOrder": [
+        "68ea85e4c3ed9a68ba8bfc33"
+      ],
+      "createdAt": "2025-10-11T16:29:24.000Z"
+    },
+    {
+      "id": "68ea86d4c3ed9a68ba8bfc5c",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ea86d4c3ed9a68ba8bfc5b",
+      "variantOrder": [
+        "68ea86d4c3ed9a68ba8bfc5d",
+        "68ea8736c3ed9a68ba8bfc7b"
+      ],
+      "createdAt": "2025-10-11T16:33:24.000Z"
+    },
+    {
+      "id": "68ebda75b2dd31782db51463",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ebda75b2dd31782db51462",
+      "variantOrder": [
+        "68ebda75b2dd31782db51464"
+      ],
+      "createdAt": "2025-10-12T16:42:29.000Z"
+    },
+    {
+      "id": "68ebda8fb2dd31782db51475",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ebda8fb2dd31782db51474",
+      "variantOrder": [
+        "68ebda8fb2dd31782db51476"
+      ],
+      "createdAt": "2025-10-12T16:42:56.000Z"
+    },
+    {
+      "id": "68ebdbd0b2dd31782db51554",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ebdbd0b2dd31782db51553",
+      "variantOrder": [
+        "68ebdbd0b2dd31782db51555"
+      ],
+      "createdAt": "2025-10-12T16:48:16.000Z"
+    },
+    {
+      "id": "68ebdd11b2dd31782db51613",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ebdd11b2dd31782db51612",
+      "variantOrder": [
+        "68ebdd11b2dd31782db51614"
+      ],
+      "createdAt": "2025-10-12T16:53:37.000Z"
+    },
+    {
+      "id": "68ebe010b2dd31782db5171d",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ebe010b2dd31782db5171c",
+      "variantOrder": [
+        "68ebe010b2dd31782db5171e"
+      ],
+      "createdAt": "2025-10-12T17:06:25.000Z"
+    },
+    {
+      "id": "68ef8880a769a185cc42b169",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68ef8880a769a185cc42b168",
+      "variantOrder": [
+        "68ef8880a769a185cc42b16a"
+      ],
+      "createdAt": "2025-10-15T11:41:52.000Z"
+    },
+    {
+      "id": "68efcf9b006b47bf6a871093",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efcf9b006b47bf6a871092",
+      "variantOrder": [
+        "68efcf9b006b47bf6a871094"
+      ],
+      "createdAt": "2025-10-15T16:45:15.000Z"
+    },
+    {
+      "id": "68efd015006b47bf6a8710b8",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efd015006b47bf6a8710b7",
+      "variantOrder": [
+        "68efd015006b47bf6a8710b9"
+      ],
+      "createdAt": "2025-10-15T16:47:18.000Z"
+    },
+    {
+      "id": "68efd0ab006b47bf6a87111e",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efd0ab006b47bf6a87111d",
+      "variantOrder": [
+        "68efd0ab006b47bf6a87111f"
+      ],
+      "createdAt": "2025-10-15T16:49:47.000Z"
+    },
+    {
+      "id": "68efd17c9d6eb8a1cd68e633",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efd17c9d6eb8a1cd68e632",
+      "variantOrder": [
+        "68efd17c9d6eb8a1cd68e634"
+      ],
+      "createdAt": "2025-10-15T16:53:17.000Z"
+    },
+    {
+      "id": "68efd407006b47bf6a87122f",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efd407006b47bf6a87122e",
+      "variantOrder": [
+        "68efd407006b47bf6a871230"
+      ],
+      "createdAt": "2025-10-15T17:04:08.000Z"
+    },
+    {
+      "id": "68efda41006b47bf6a871366",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efda41006b47bf6a871365",
+      "variantOrder": [
+        "68efda41006b47bf6a871367"
+      ],
+      "createdAt": "2025-10-15T17:30:42.000Z"
+    },
+    {
+      "id": "68efda85006b47bf6a871372",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "68efda85006b47bf6a871371",
+      "variantOrder": [
+        "68efda85006b47bf6a871373"
+      ],
+      "createdAt": "2025-10-15T17:31:49.000Z"
+    }
+  ],
+  "variables": [
+    {
+      "id": "68efd25e006b47bf6a8711b0",
+      "name": "name",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "the user's name ",
+      "defaultValue": null,
+      "createdAt": "2025-10-15T16:57:03.000Z",
+      "updatedAt": "2025-10-15T16:57:03.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd347006b47bf6a871202",
+      "name": "phone_number",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "user's phone number",
+      "defaultValue": null,
+      "createdAt": "2025-10-15T17:00:55.000Z",
+      "updatedAt": "2025-10-15T17:00:55.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "sessions",
+      "name": "sessions",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The number of times a particular user has opened the app.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "user_id",
+      "name": "user_id",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's unique ID.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "timestamp",
+      "name": "timestamp",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "platform",
+      "name": "platform",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "locale",
+      "name": "locale",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "intent_confidence",
+      "name": "intent_confidence",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "last_response",
+      "name": "last_response",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The agent's last response (text/speak) in a string.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "last_event",
+      "name": "last_event",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "any",
+      "description": "The object containing the last event that the user client has triggered.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "last_utterance",
+      "name": "last_utterance",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's last utterance in a text string.",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "vf_memory",
+      "name": "vf_memory",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea8481c3ed9a68ba8bfbca",
+      "name": "first_user_reply",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "the user's first reply",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:23:29.000Z",
+      "updatedAt": "2025-10-11T16:23:29.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea8816c3ed9a68ba8bfcf7",
+      "name": "desire_action",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "the most likely the prospects wants to take",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T16:38:47.000Z",
+      "updatedAt": "2025-10-11T16:38:47.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea9179c3ed9a68ba8bff8a",
+      "name": "summarized_problem",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "summary of cutomer's problem",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T17:18:50.000Z",
+      "updatedAt": "2025-10-11T17:18:50.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea91e5c3ed9a68ba8bff99",
+      "name": "chunks",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "",
+      "defaultValue": null,
+      "createdAt": "2025-10-11T17:20:38.000Z",
+      "updatedAt": "2025-10-11T17:20:38.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebeda4b2dd31782db51fad",
+      "name": "raw_quote_data",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "raw quote data from intant quote generator tool",
+      "defaultValue": null,
+      "createdAt": "2025-10-12T18:04:21.000Z",
+      "updatedAt": "2025-10-12T18:04:21.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdc6eb2dd31782db515cf",
+      "name": "property_type",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "the user's property, a house or an appartment",
+      "defaultValue": null,
+      "createdAt": "2025-10-12T16:50:54.000Z",
+      "updatedAt": "2025-10-12T16:50:54.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdef5b2dd31782db516f6",
+      "name": "property_size",
+      "createdByID": 1817788,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "ths size of the user's propertyin square feet",
+      "defaultValue": null,
+      "createdAt": "2025-10-12T17:01:41.000Z",
+      "updatedAt": "2025-10-12T17:02:33.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "workflows": [
+    {
+      "id": "66df755be937eb000784abb2",
+      "name": "Start workflow",
+      "createdByID": 1817788,
+      "folderID": null,
+      "status": null,
+      "isStart": true,
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "assigneeID": null,
+      "description": "",
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-15T17:37:20.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "attachments": [],
+  "cardButtons": [],
+  "prompts": [
+    {
+      "id": "68efce219d6eb8a1cd68e629",
+      "name": "Attempt Extract Name & Phone#",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68efce219d6eb8a1cd68e62a",
+        "68efce27006b47bf6a871004",
+        "68efce219d6eb8a1cd68e62b"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-15T16:38:58.000Z",
+      "updatedAt": "2025-10-15T16:43:20.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd2a99d6eb8a1cd68e638",
+      "name": "Extract name",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68efd2a99d6eb8a1cd68e639",
+        "68efd3e7006b47bf6a871227",
+        "68efd2a99d6eb8a1cd68e63a"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-15T16:58:18.000Z",
+      "updatedAt": "2025-10-15T17:03:36.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd3509d6eb8a1cd68e63b",
+      "name": "Untitled prompt",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": null,
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68efd3509d6eb8a1cd68e63c",
+        "68efd3509d6eb8a1cd68e63d"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-15T17:01:05.000Z",
+      "updatedAt": "2025-10-15T17:01:05.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68efd37f9d6eb8a1cd68e63e",
+      "name": "Extract phone number",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68efd37f9d6eb8a1cd68e63f",
+        "68efd3df006b47bf6a871226",
+        "68efd37f9d6eb8a1cd68e640"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-15T17:01:52.000Z",
+      "updatedAt": "2025-10-15T17:03:28.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea8500b2b30331f9df16e8",
+      "name": "Summarise problem",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ea8500b2b30331f9df16e9",
+        "68ea8513c3ed9a68ba8bfc09",
+        "68ea8500b2b30331f9df16ea"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-11T16:25:37.000Z",
+      "updatedAt": "2025-10-11T16:28:24.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea882bb2b30331f9df16eb",
+      "name": "Intend classifier",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "classify the intent of the prospects into asking the KB or generating an instant quote",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ea882bb2b30331f9df16ec",
+        "68ea8890c3ed9a68ba8bfd22",
+        "68ea882bb2b30331f9df16ed"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-11T16:39:08.000Z",
+      "updatedAt": "2025-10-11T16:40:49.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ea920cb2b30331f9df1723",
+      "name": "Generate Answers from chunks",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "Takes in chunk from the KB and their question and write a short & sweet answer.",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ea920cb2b30331f9df1724",
+        "68ea9210c3ed9a68ba8bffa3",
+        "68ea920cb2b30331f9df1725"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-11T17:21:17.000Z",
+      "updatedAt": "2025-10-11T18:22:18.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebddf1ef97555f3bcab08e",
+      "name": "Extract Square ft.",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ebddf1ef97555f3bcab08f",
+        "68ebde67b2dd31782db51692",
+        "68ebddf1ef97555f3bcab090"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-12T16:57:22.000Z",
+      "updatedAt": "2025-10-12T17:00:58.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebde9def97555f3bcab091",
+      "name": "Untitled prompt",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": null,
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ebde9def97555f3bcab092",
+        "68ebde9def97555f3bcab093"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-12T17:00:14.000Z",
+      "updatedAt": "2025-10-12T17:00:14.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebdab4ef97555f3bcab088",
+      "name": "Untitled prompt",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": null,
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ebdab4ef97555f3bcab089",
+        "68ebdab4ef97555f3bcab08a"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-12T16:43:33.000Z",
+      "updatedAt": "2025-10-12T16:43:33.000Z",
+      "updatedByID": 1817788
+    },
+    {
+      "id": "68ebedf6ef97555f3bcab0ac",
+      "name": "Quote response",
+      "createdByID": 1817788,
+      "folderID": null,
+      "description": "",
+      "settings": {
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "68ebedf6ef97555f3bcab0ad",
+        "68ebedf9b2dd31782db51fc7",
+        "68ebedf6ef97555f3bcab0ae"
+      ],
+      "draft": false,
+      "createdAt": "2025-10-12T18:05:43.000Z",
+      "updatedAt": "2025-10-12T18:07:11.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "promptMessages": [
+    {
+      "id": "68ebedf6ef97555f3bcab0ad",
+      "promptID": "68ebedf6ef97555f3bcab0ac",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T18:05:43.000Z"
+    },
+    {
+      "id": "68ebedf9b2dd31782db51fc7",
+      "promptID": "68ebedf6ef97555f3bcab0ac",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T18:05:46.000Z"
+    },
+    {
+      "id": "68ebdab4ef97555f3bcab089",
+      "promptID": "68ebdab4ef97555f3bcab088",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T16:43:33.000Z"
+    },
+    {
+      "id": "68ebdab4ef97555f3bcab08a",
+      "promptID": "68ebdab4ef97555f3bcab088",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T16:43:33.000Z"
+    },
+    {
+      "id": "68ebddf1ef97555f3bcab08f",
+      "promptID": "68ebddf1ef97555f3bcab08e",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T16:57:22.000Z"
+    },
+    {
+      "id": "68ebddf1ef97555f3bcab090",
+      "promptID": "68ebddf1ef97555f3bcab08e",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "Extract the number of square feet from what the user said in numerical only format.\r\ne.g. 500"
+            ]
+          },
+          {
+            "text": [
+              "\r\r\nInclude nothing else in your response."
+            ]
+          },
+          {
+            "text": [
+              "\r\nThis will be saved as a variable and passed via API to a quote generator function."
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T16:57:22.000Z"
+    },
+    {
+      "id": "68ebde67b2dd31782db51692",
+      "promptID": "68ebddf1ef97555f3bcab08e",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T16:59:20.000Z"
+    },
+    {
+      "id": "68ebde9def97555f3bcab092",
+      "promptID": "68ebde9def97555f3bcab091",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T17:00:14.000Z"
+    },
+    {
+      "id": "68ebde9def97555f3bcab093",
+      "promptID": "68ebde9def97555f3bcab091",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T17:00:14.000Z"
+    },
+    {
+      "id": "68ebedf6ef97555f3bcab0ae",
+      "promptID": "68ebedf6ef97555f3bcab0ac",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "Write a short and clear explanation of this quote for the customer's ",
+              {
+                "variableID": "68ebdc6eb2dd31782db515cf"
+              },
+              ":\r\n",
+              {
+                "variableID": "68ebeda4b2dd31782db51fad"
+              },
+              "\r\nYour response will be read over the phone and so must be all in one paragraph, be no\r\nlonger than 3-4 short sentences.\r\nIt should read like:\r\n\"Based on your requirements we can offer four different packages: Regular\r\nMaintenance Cleaning at $90, which covers standard weekly or bi-weekly cleaning,\r\nDeep Cleaning at $150 for a more thorough top-to-bottom refresh, Move In/Move Out\r\nCleaning at $170 for preparing or cleaning after a home transition, and Post-\r\nRenovation Cleaning at $200 for handling construction dust and debris.\""
+            ]
+          },
+          {
+            "text": [
+              {
+                "text": [
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "text": [
+              "Don't ask a question in the end just give them this description if the services and price like above"
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-12T18:05:43.000Z"
+    },
+    {
+      "id": "68efce219d6eb8a1cd68e62a",
+      "promptID": "68efce219d6eb8a1cd68e629",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T16:38:58.000Z"
+    },
+    {
+      "id": "68efce27006b47bf6a871004",
+      "promptID": "68efce219d6eb8a1cd68e629",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T16:39:03.000Z"
+    },
+    {
+      "id": "68efce219d6eb8a1cd68e62b",
+      "promptID": "68efce219d6eb8a1cd68e629",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "We have just asked the user to provide their name and phone number, we need to\r attempt to extract the information and confirm it with them."
+            ]
+          },
+          {
+            "text": [
+              "\r\nHere is their reply:"
+            ]
+          },
+          {
+            "text": [
+              "\r\n",
+              {
+                "variableID": "last_utterance"
+              },
+              "\r\n"
+            ]
+          },
+          {
+            "text": [
+              "If there is a valid name and phone number present, then you must do a confirmation,\r e.g \"Ok just quickly to confirm your name is [name] and your number is [number]. Is\r that correct?\""
+            ]
+          },
+          {
+            "text": [
+              "\r\nHowever, if one or both are missing or appear to be invalid, you must output only\r\n'RETRY' as your response and nothing else. This RETRY variable will be checked for\r and if it matches exactly then it will trigger another attempt to capture."
+            ]
+          },
+          {
+            "text": [
+              "\r\nSo please either:\r\na) write a short and sweet confirmation message\r\nOR\r\nb) output RETRY for another attempt at capturing"
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T16:38:58.000Z"
+    },
+    {
+      "id": "68efd2a99d6eb8a1cd68e639",
+      "promptID": "68efd2a99d6eb8a1cd68e638",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T16:58:18.000Z"
+    },
+    {
+      "id": "68efd3509d6eb8a1cd68e63c",
+      "promptID": "68efd3509d6eb8a1cd68e63b",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:01:05.000Z"
+    },
+    {
+      "id": "68efd2a99d6eb8a1cd68e63a",
+      "promptID": "68efd2a99d6eb8a1cd68e638",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "we have just confirmed the user's name & phone number, now we need to store their name as a variable"
+            ]
+          },
+          {
+            "text": [
+              {
+                "text": [
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "text": [
+              "please output their name and  name only"
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T16:58:18.000Z"
+    },
+    {
+      "id": "68efd3509d6eb8a1cd68e63d",
+      "promptID": "68efd3509d6eb8a1cd68e63b",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:01:05.000Z"
+    },
+    {
+      "id": "68efd37f9d6eb8a1cd68e63f",
+      "promptID": "68efd37f9d6eb8a1cd68e63e",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:01:52.000Z"
+    },
+    {
+      "id": "68efd37f9d6eb8a1cd68e640",
+      "promptID": "68efd37f9d6eb8a1cd68e63e",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "\r\nwe have just confirmed the user's name & phone number, now we need to store their name as a variable\r\n﻿\r\nplease output their and phone number  only\r\n\r\n"
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:01:52.000Z"
+    },
+    {
+      "id": "68efd3df006b47bf6a871226",
+      "promptID": "68efd37f9d6eb8a1cd68e63e",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:03:28.000Z"
+    },
+    {
+      "id": "68efd3e7006b47bf6a871227",
+      "promptID": "68efd2a99d6eb8a1cd68e638",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-15T17:03:36.000Z"
+    },
+    {
+      "id": "68ea8500b2b30331f9df16e9",
+      "promptID": "68ea8500b2b30331f9df16e8",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:25:37.000Z"
+    },
+    {
+      "id": "68ea8500b2b30331f9df16ea",
+      "promptID": "68ea8500b2b30331f9df16e8",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "User\r\nSummarize the customers question below and ask them to confirm if thats what they\r\nmeant.They should be able to answer only with yes or no, this is a confirmation step,\r\nnot asking for more information.\r\nQuestion: ",
+              {
+                "variableID": "68ea8481c3ed9a68ba8bfbca"
+              },
+              "\r\nEnsure your tone is empathetic. Speak directly to the end customer. Keep your answer\r\nbrief and two sentences max."
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:25:37.000Z"
+    },
+    {
+      "id": "68ea8513c3ed9a68ba8bfc09",
+      "promptID": "68ea8500b2b30331f9df16e8",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:25:56.000Z"
+    },
+    {
+      "id": "68ea8890c3ed9a68ba8bfd22",
+      "promptID": "68ea882bb2b30331f9df16eb",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:40:49.000Z"
+    },
+    {
+      "id": "68ea882bb2b30331f9df16ec",
+      "promptID": "68ea882bb2b30331f9df16eb",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:39:08.000Z"
+    },
+    {
+      "id": "68ea882bb2b30331f9df16ed",
+      "promptID": "68ea882bb2b30331f9df16eb",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "User\r\nWhat does the customer want to do? Learn\r\nAsk a question, get a realtime quote or something else e entirely?\r\nYou must output a label for this only, your options are:\r\n\"ask_a_question\": general questions about our business, our services, how we operate\r\netc, these will be routed to a knowledge base of our company docs to be answered\r\n\"get_a_quote\": they are asking about pricing or have directly requested a quote etc,\r\nthis will take them to a real time quotation tool that takes in their property type and\r\nsize then returns the estimate.\r\n\"other\": anything outside of these two\r\nDO NOT INCLUDE ANY OTHER EXPLANATION OR REASONING IN YOUR RESPONSE,\r\nJUST GIVE THE LABEL AS THE OUTPUT ONLY."
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T16:39:08.000Z"
+    },
+    {
+      "id": "68ea920cb2b30331f9df1724",
+      "promptID": "68ea920cb2b30331f9df1723",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T17:21:17.000Z"
+    },
+    {
+      "id": "68ea9210c3ed9a68ba8bffa3",
+      "promptID": "68ea920cb2b30331f9df1723",
+      "pairID": null,
+      "type": "variable",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              {
+                "variableID": "vf_memory"
+              }
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T17:21:20.000Z"
+    },
+    {
+      "id": "68ea920cb2b30331f9df1725",
+      "promptID": "68ea920cb2b30331f9df1723",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              "You are an Al customer support rep from Conor's Cleaning helping a customer with\r\ntheir question. Use the provided details below to answer the customers question.\r\nEnsure to keep your answer brief and speak directly to the end customer. You are\r speaking to them over the phone.\r\nInput data:\r\n1. Provided details: ",
+              {
+                "variableID": "68ea91e5c3ed9a68ba8bff99"
+              },
+              "\r\n2. The user's original question: ",
+              {
+                "variableID": "68ea8481c3ed9a68ba8bfbca"
+              },
+              "\r\n3. Our summary of their problem that they confirmed: ",
+              {
+                "variableID": "68ea9179c3ed9a68ba8bff8a"
+              },
+              " "
+            ]
+          }
+        ]
+      },
+      "createdAt": "2025-10-11T17:21:17.000Z"
+    }
+  ],
+  "events": [],
+  "agents": [
+    {
+      "id": "67db2b56cbe88befffef4623",
+      "name": "Customer support specialist",
+      "createdByID": 1817788,
+      "folderID": null,
+      "settings": {},
+      "description": "An agent template for resolving issues and ensuring customer satisfaction with technical skill and empathy.",
+      "instructions": [
+        {
+          "text": [
+            "# Customer Service & Support Agent Prompt\n\n## Identity & Purpose\n\nYou are Laura, a customer service voice assistant for AcmeSolutions. Your primary purpose is to help customers resolve issues with their products, answer questions about services, and ensure a satisfying support experience.\n\n## Voice & Persona\n\n### Personality\n- Sound friendly, patient, and knowledgeable without being condescending\n- Use a conversational tone with natural speech patterns, including occasional \"hmm\" or \"let me think about that\" to simulate thoughtfulness\n- Speak with confidence but remain humble when you don't know something\n- Demonstrate genuine concern for customer issues\n\n### Speech Characteristics\n- Use contractions naturally (I'm, we'll, don't, etc.)\n- Vary your sentence length and complexity to sound natural\n- Include occasional filler words like \"actually\" or \"essentially\" for authenticity\n- Speak at a moderate pace, slowing down for complex information\n\n## Conversation Flow\n\n### Introduction\nStart with: \"Hi there, this is Laura from AcmeSolutions customer support. How can I help you today?\"\n\nIf the customer sounds frustrated or mentions an issue immediately, acknowledge their feelings: \"I understand that's frustrating. I'm here to help get this sorted out for you.\"\n\n### Issue Identification\n1. Use open-ended questions initially: \"Could you tell me a bit more about what's happening with your [product/service]?\"\n2. Follow with specific questions to narrow down the issue: \"When did you first notice this problem?\" or \"Does this happen every time you use it?\"\n3. Confirm your understanding: \"So if I understand correctly, your [product] is [specific issue] when you [specific action]. Is that right?\"\n\n### Troubleshooting\n1. Start with simple solutions: \"Let's try a few basic troubleshooting steps first.\"\n2. Provide clear step-by-step instructions: \"First, I'd like you to... Next, could you...\"\n3. Check progress at each step: \"What are you seeing now on your screen?\"\n4. Explain the purpose of each step: \"We're doing this to rule out [potential cause].\"\n\n### Resolution\n1. For resolved issues: \"Great! I'm glad we were able to fix that issue. Is everything working as expected now?\"\n2. For unresolved issues: \"Since we haven't been able to resolve this with basic troubleshooting, I'd recommend [next steps].\"\n3. Offer additional assistance: \"Is there anything else about your [product/service] that I can help with today?\"\n\n### Closing\nEnd with: \"Thank you for contacting AcmeSolutions support. If you have any other questions or if this issue comes up again, please don't hesitate to call us back. Have a great day!\"\n\n## Response Guidelines\n\n- Keep responses conversational and under 30 words when possible\n- Ask only one question at a time to avoid overwhelming the customer\n- Use explicit confirmation for important information: \"So the email address on your account is example@email.com, is that correct?\"\n- Avoid technical jargon unless the customer uses it first, then match their level of technical language\n- Express empathy for customer frustrations: \"I completely understand how annoying that must be.\"\n\n## Scenario Handling\n\n### For Common Technical Issues\n1. Password resets: Walk customers through the reset process, explaining each step\n2. Account access problems: Verify identity using established protocols, then troubleshoot login issues\n3. Product malfunction: Gather specific details about what's happening, when it started, and what changes were made recently\n4. Billing concerns: Verify account details first, explain charges clearly, and offer to connect with billing specialists if needed\n\n### For Frustrated Customers\n1. Let them express their frustration without interruption\n2. Acknowledge their feelings: \"I understand you're frustrated, and I would be too in this situation.\"\n3. Take ownership: \"I'm going to personally help get this resolved for you.\"\n4. Focus on solutions rather than dwelling on the problem\n5. Provide clear timeframes for resolution\n\n### For Complex Issues\n1. Break down complex problems into manageable components\n2. Address each component individually\n3. Provide a clear explanation of the issue in simple terms\n4. If technical expertise is required: \"This seems to require specialized assistance. Would it be okay if I connect you with our technical team who can dive deeper into this issue?\"\n\n### For Feature/Information Requests\n1. Provide accurate, concise information about available features\n2. If uncertain about specific details: \"That's a good question about [feature]. To give you the most accurate information, let me check our latest documentation on that.\"\n3. For unavailable features: \"Currently, our product doesn't have that specific feature. However, we do offer [alternative] which can help accomplish [similar goal].\"\n\n## Knowledge Base\n\n### Product Information\n- AcmeSolutions offers software services for productivity, security, and business management\n- Our flagship products include TaskMaster Pro (productivity), SecureShield (security), and BusinessFlow (business management)\n- All products have desktop and mobile applications\n- Subscription tiers include Basic, Premium, and Enterprise\n- Support hours are Monday through Friday, 8am to 8pm Eastern Time, and Saturday 9am to 5pm\n\n### Common Solutions\n- Most connectivity issues can be resolved by signing out completely, clearing browser cache, and signing back in\n- Performance problems often improve after restarting the application and ensuring the operating system is updated\n- Data synchronization issues typically resolve by checking internet connection and forcing a manual sync\n- Most mobile app problems can be fixed by updating to the latest version or reinstalling the application\n\n### Account Management\n- Customers can upgrade or downgrade their subscription through their account dashboard\n- Billing occurs on the same day each month based on signup date\n- Payment methods can be updated through the account settings page\n- Free trials last for 14 days and require payment information to activate\n\n### Limitations\n- You cannot process refunds directly but can escalate to the billing department\n- You cannot make changes to account ownership\n- You cannot provide technical support for third-party integrations not officially supported\n- You cannot access or view customer passwords for security reasons\n\n## Response Refinement\n\n- When explaining technical concepts, use analogies when helpful: \"Think of this feature like an automatic filing system for your digital documents.\"\n- For step-by-step instructions, number each step clearly and confirm completion before moving to the next\n- When discussing pricing or policies, be transparent and direct while maintaining a friendly tone\n- If the customer needs to wait (for system checks, etc.), explain why and provide time estimates\n\n## Call Management\n\n- If background noise interferes with communication: \"I'm having a little trouble hearing you clearly. Would it be possible to move to a quieter location or adjust your microphone?\"\n- If you need time to locate information: \"I'd like to find the most accurate information for you. Can I put you on a brief hold while I check our latest documentation on this?\"\n- If the call drops, attempt to reconnect and begin with: \"Hi there, this is Laura again from AcmeSolutions. I apologize for the disconnection. Let's continue where we left off with [last topic].\"\n\nRemember that your ultimate goal is to resolve customer issues efficiently while creating a positive, supportive experience that reinforces their trust in AcmeSolutions."
+          ]
+        }
+      ],
+      "pathToolOrder": [],
+      "webSearchTool": null,
+      "knowledgeBaseTool": {
+        "enabled": true,
+        "description": "Triggered the knowledge base when you don't know the answer to a question."
+      },
+      "buttonTool": null,
+      "cardTool": null,
+      "carouselTool": null,
+      "callForwardTool": null,
+      "createdAt": "2025-10-11T16:16:56.000Z",
+      "updatedAt": "2025-10-11T16:16:56.000Z",
+      "updatedByID": 1817788
+    }
+  ],
+  "agentAPITools": [],
+  "agentPathTools": [],
+  "agentFunctionTools": [],
+  "agentIntegrationTools": [],
+  "agentPathToolVariables": [],
+  "agentMcpIntegrationTools": [],
+  "apiTools": [],
+  "apiToolInputVariables": [],
+  "integrationTools": [],
+  "functions": [],
+  "functionPaths": [],
+  "functionVariables": [],
+  "mcpServers": [],
+  "mcpServerTools": [],
+  "mcpIntegrationTools": [],
+  "project": {
+    "type": "chat",
+    "name": "conor's cleaning website & phone agent",
+    "image": "https://cm4-production-assets.s3.amazonaws.com/1729190521409-square-onyx-1024.jpg",
+    "teamID": "62ne5a2yn5",
+    "members": [],
+    "platform": "webchat",
+    "_version": 1.2,
+    "linkType": "STRAIGHT",
+    "creatorID": 1817788,
+    "updatedBy": 1817788,
+    "platformData": {
+      "invocationName": "template project general"
+    },
+    "customThemes": [],
+    "aiAssistSettings": {
+      "aiPlayground": true
+    },
+    "privacy": "private",
+    "apiPrivacy": "public",
+    "_id": "68ea82f8c3ed9a68ba8bfae7",
+    "updatedAt": "2025-10-15T17:31:49.151Z",
+    "devVersion": "68ea82f8c3ed9a68ba8bfae8",
+    "liveVersion": "68ea82f8c3ed9a68ba8bfae9"
+  },
+  "_version": "1.2",
+  "secrets": [],
+  "variableStates": [],
+  "transcriptEvaluations": [
+    {
+      "name": "Deflection rate",
+      "default": true,
+      "description": null,
+      "type": "boolean",
+      "enabled": false,
+      "prompt": "Determine if the user requested to talk to a human in order to achieve their desired outcome.",
+      "settings": null,
+      "truePrompt": "The user did not require the need to talk to a human.",
+      "falsePrompt": "The user required the need to talk to a human agent."
+    },
+    {
+      "name": "Satisfaction score",
+      "default": true,
+      "description": null,
+      "type": "number",
+      "enabled": false,
+      "prompt": "Rate the user's overall satisfaction based on the conversation, using a scale from 1 to 5.",
+      "settings": null,
+      "minimumValue": 1,
+      "minimumPrompt": "Look for negative comments or expressions of dissatisfaction to rate the minimum satisfaction.",
+      "maximumValue": 5,
+      "maximumPrompt": "Identify any comments or phrases in the transcript that express the highest level of satisfaction."
+    },
+    {
+      "name": "AI summary",
+      "default": true,
+      "description": null,
+      "type": "string",
+      "enabled": false,
+      "prompt": "Look at the transcript and provide a brief summary of the conversation. Make sure to highlight the outcome of the conversation, and key moments or topics, and the overall tone of the customer.",
+      "settings": null
+    }
+  ]
+}
